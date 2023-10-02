@@ -8,3 +8,6 @@ Learning Objectives
 - To impart a foundational understanding of data science methodologies and techniques.
 - To facilitate hands-on experience with Python libraries such as Pandas, NumPy, and Matplotlib.
 - To enable graduate students to analyze and interpret diverse types of data, including numeric, textual, time-series, image, and video data.
+
+## Workshops in this series:
+1. [Introduction to Python for Data Science](https://github.com/ua-datalab/Workshops/wiki/Introduction-to-Python-for-Data-Science)
