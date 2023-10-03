@@ -571,7 +571,7 @@ print(v.T)  # Prints "[1 2 3]"
 ***
 
 Created: 05/20/2022 (C. Lizárraga); 
-Last update: 09/28/2023 (M. Krishnaswamy)
+Last update: 10/03/2023 (M. Krishnaswamy)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [  CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
