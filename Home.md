@@ -2,6 +2,12 @@ Welcome to the Workshops wiki!
 
 # Unlocking the Power of Data: A Journey Through Machine Learning & Deep Learning
 
+<img src="https://plus.unsplash.com/premium_photo-1674066121357-1da0690ad7fd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" width=640>
+
+(Image credit: [Anita Austvika, Unsplash+](https://unsplash.com/photos/wimfEOROeHs))
+
+***
+
 This series aims to provide a comprehensive introduction to data science using Python tools. Through eight one-hour sessions, you will gain hands-on experience in analyzing various types of data, such as numbers, text, time-series, images, and videos.
 These workshops are designed to equip you with the necessary skills and knowledge for academic and professional growth in data science. Your participation in these workshops will improve your understanding of the subject and allow you to connect with peers and experts from different fields.
 Learning Objectives
