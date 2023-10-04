@@ -49,7 +49,7 @@ There are several options for working with Python.
 
 For our workshops we will be using Jupyter Notebooks run on Google Colab.
 
-**[Please see Slides](https://docs.google.com/presentation/d/1TKrgqGFTiptUi-tbNtwG-rHS1UsYPPSqXdEZdlRFgU0/edit?usp=sharing)
+**[Please see Slides](https://docs.google.com/presentation/d/1TKrgqGFTiptUi-tbNtwG-rHS1UsYPPSqXdEZdlRFgU0/edit?usp=sharing)**
 
 ### Working in Python.
 
