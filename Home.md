@@ -22,6 +22,12 @@ Learning Objectives
 
 
 ***
+### Other resources
+
+* [Previous workshops](https://workshops-uad7.github.io/)
+* [Data Science Learning Resources wiki](https://github.com/ua-data7/LearningResources/wiki#welcome-to-the-data-science-learning-resources-wiki)
+
+***
 
 Updated: 10-04-2023
 
