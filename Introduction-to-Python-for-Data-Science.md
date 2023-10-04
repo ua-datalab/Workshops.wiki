@@ -1,6 +1,6 @@
  **UA DATALAB WORKSHOP SERIES, FALL 2023**
 
-#### (This notes: https://github.com/ua-datalab/Workshops/blob/main/Introduction-to-Python-for-Data-Science/Intro_to_Python.ipynb)
+#### (These notes: https://github.com/ua-datalab/Workshops/blob/main/Introduction-to-Python-for-Data-Science/Intro_to_Python.ipynb)
 
 ## An Introduction to Python for Data Science
 
@@ -49,7 +49,7 @@ There are several options for working with Python.
 
 For our workshops we will be using Jupyter Notebooks run on Google Colab.
 
-#### Slides: https://docs.google.com/presentation/d/1TKrgqGFTiptUi-tbNtwG-rHS1UsYPPSqXdEZdlRFgU0/edit?usp=sharing
+**[Please see Slides](https://docs.google.com/presentation/d/1TKrgqGFTiptUi-tbNtwG-rHS1UsYPPSqXdEZdlRFgU0/edit?usp=sharing)
 
 ### Working in Python.
 
