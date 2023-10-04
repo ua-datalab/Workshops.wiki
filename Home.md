@@ -1,6 +1,6 @@
 Welcome to the Workshops wiki!
 
-# Unlocking the Power of Data: A Journey Through Machine Learning & Deep Learning
+## Unlocking the Power of Data: A Journey Through Machine Learning & Deep Learning
 
 <img src="https://plus.unsplash.com/premium_photo-1674066121357-1da0690ad7fd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" width=640>
 
@@ -15,7 +15,8 @@ Learning Objectives
 - To facilitate hands-on experience with Python libraries such as Pandas, NumPy, and Matplotlib.
 - To enable graduate students to analyze and interpret diverse types of data, including numeric, textual, time-series, image, and video data.
 
-## Workshops in this series:
+### Workshops in this series
+
 1. [Introduction to Python for Data Science](https://github.com/ua-datalab/Workshops/wiki/Introduction-to-Python-for-Data-Science)
 2. [Data Wrangling 101: Pandas in Action]()
 3. [Statistical Inference: The Backbone of Data Science]()
