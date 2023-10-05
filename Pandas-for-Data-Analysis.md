@@ -128,14 +128,7 @@ We list a small collection of repositories having available datasets for practic
 
 ### Pandas Cheat Sheets
 
-* [Pandas Cheat Sheet](https://www.dataquest.io/blog/pandas-cheat-sheet/)
-* [Pandas Basic](https://datacamp-community-prod.s3.amazonaws.com/f04456d7-8e61-482f-9cc9-da6f7f25fc9b)
-* [Data Wrangling 1](https://pandas.pydata.org/Pandas_Cheat_Sheet.pdf) 
-* [Data Wrangling 2](https://datacamp-community-prod.s3.amazonaws.com/d4efb29b-f9c6-4f1c-8c98-6f568d88b48f)
-* [Importing Data](https://datacamp-community-prod.s3.amazonaws.com/72e88aa1-b4f2-4658-9d86-15becf8263df)
-
-
-
+* [General Cheat Sheet](https://pandas.pydata.org/Pandas_Cheat_Sheet.pdf)
 
 ### General References.
 
@@ -145,12 +138,11 @@ We list a small collection of repositories having available datasets for practic
 * [Python for Data Analysis, 3rd. Edition](https://wesmckinney.com/book/). Wes McKinney (O'Reilly Media, 2021).
 * [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/). Jake VanderPlas (O'Reilly Media, 2016).
 
-
 ***
 
 
 Created: 01/30/2022 (C. Lizarraga); 
-Last update: 10/11/2022 (C. Lizarraga)
+Last update: 10/03/2023 (B. Huppenthal)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
