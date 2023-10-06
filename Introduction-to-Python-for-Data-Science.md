@@ -1,6 +1,8 @@
  **UA DATALAB WORKSHOP SERIES, FALL 2023**
 
-**(These notes: https://github.com/ua-datalab/Workshops/wiki/Introduction-to-Python-for-Data-Science)**
+(These notes: https://github.com/ua-datalab/Workshops/wiki/Introduction-to-Python-for-Data-Science)
+
+([Link to Zoom recording](https://arizona.zoom.us/rec/share/4oHvg2ZVv2oE4axy8AfKIrq0hsGw6I4KyClOcOWXZsT_Id8w8S0Ko4Ufw4NRTA3c.wjBE_f6PBcS52aoA) - (10-03-2023)
 ## An Introduction to Python for Data Science
 
 <p><img src="https://github.com/clizarraga-UAD7/Workshops/blob/main/Python-Ecosystem.png" width=840 title="Python Ecosystem">
