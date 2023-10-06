@@ -1,5 +1,9 @@
 ## Introduction to the Pandas Library
 
+These notes: **https://github.com/ua-datalab/Workshops/wiki/Pandas-for-Data-Analysis**
+
+Link to Zoom recording (10-10-2023) 
+
 ![Pandas Library](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Pandas_logo.svg/320px-Pandas_logo.svg.png)
 
 (Image Credit: Wikimedia Commons, CC)
