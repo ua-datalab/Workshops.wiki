@@ -1,6 +1,6 @@
 ## Introduction to the Pandas Library
 
-:notebook: These notes: **https://github.com/ua-datalab/Workshops/wiki/Pandas-for-Data-Analysis**
+:notebook: These notes: **https://github.com/ua-datalab/Workshops/blob/main/Introduction-to-Pandas/pandas-intro.ipynb**
 
 :video_camera: Link to Zoom recording (10-10-2023) 
 
