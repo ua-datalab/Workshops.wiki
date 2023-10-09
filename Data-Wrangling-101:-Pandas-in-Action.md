@@ -1,6 +1,8 @@
 ## Data Wrangling 101: Pandas in Action
 
-:notebook: These notes: **https://github.com/ua-datalab/Workshops/blob/main/Introduction-to-Pandas/pandas-intro.ipynb**
+### :notebook: These notes: https://github.com/ua-datalab/Workshops/wiki/Data-Wrangling-101%3A-Pandas-in-Action
+
+### 💻 Code: https://github.com/ua-datalab/Workshops/blob/main/Introduction-to-Pandas/pandas-intro.ipynb
 
 :video_camera: Link to Zoom recording (10-10-2023) 
 
