@@ -18,7 +18,7 @@ Learning Objectives
 ### Workshops in this series
 
 1. [Introduction to Python for Data Science](https://github.com/ua-datalab/Workshops/wiki/Introduction-to-Python-for-Data-Science)
-2. [Data Wrangling 101: Pandas in Action](https://github.com/ua-datalab/Workshops/wiki/Pandas-for-Data-Analysis)
+2. [Data Wrangling 101: Pandas in Action](https://github.com/ua-datalab/Workshops/wiki/Data%20Wrangling%20101:%20Pandas%20in%20Action)
 3. [Statistical Inference: The Backbone of Data Science](https://github.com/ua-datalab/Workshops/wiki/Statistical-Inference)
 
 
