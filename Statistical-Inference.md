@@ -1,6 +1,17 @@
 
 ## Statistical Inference: The Backbone of Data Science
 
+***
+UA DATALAB WORKSHOP SERIES, FALL 2023
+
+📓 These notes: https://github.com/ua-datalab/Workshops/wiki/Statistical-Inference/
+
+💻 Codebase with examples: 
+
+[📹 Link to Zoom recording]() - (10-17-2023)
+
+*** 
+
 <img src="https://images.unsplash.com/photo-1690068867587-d7572f95ff33?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" width=840>
 
 (Image credit: [Martin Martz, Unsplash+](https://unsplash.com/photos/a-close-up-of-a-cell-phone-with-a-blue-background-9-0W7HV-5NI))
