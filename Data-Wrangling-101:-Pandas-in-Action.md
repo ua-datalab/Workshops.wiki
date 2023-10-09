@@ -1,6 +1,6 @@
 ## Data Wrangling 101: Pandas in Action
 
-### :notebook: These notes: https://github.com/ua-datalab/Workshops/wiki/Data-Wrangling-101%3A-Pandas-in-Action
+### :notebook: These notes: https://github.com/ua-datalab/Workshops/wiki/Data-Wrangling-101:-Pandas-in-Action
 
 ### 💻 Code: https://github.com/ua-datalab/Workshops/blob/main/Data_Wrangling_101_Pandas_in_Action/Data_Wrangling_101_Pandas_in_Action.ipynb
 
