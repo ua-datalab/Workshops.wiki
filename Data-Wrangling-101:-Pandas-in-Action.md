@@ -2,9 +2,9 @@
 
 ### :notebook: These notes: https://github.com/ua-datalab/Workshops/wiki/Data-Wrangling-101%3A-Pandas-in-Action
 
-### 💻 Code: https://github.com/ua-datalab/Workshops/blob/main/Introduction-to-Pandas/pandas-intro.ipynb
+### 💻 Code: https://github.com/ua-datalab/Workshops/blob/main/Data_Wrangling_101_Pandas_in_Action/Data_Wrangling_101_Pandas_in_Action.ipynb
 
-:video_camera: Link to Zoom recording (10-10-2023) 
+### :video_camera: Link to Zoom recording (10-10-2023) 
 
 ![Pandas Library](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Pandas_logo.svg/320px-Pandas_logo.svg.png)
 
