@@ -1,8 +1,10 @@
 ## Data Wrangling 101: Pandas in Action
 
-### :notebook: These notes: https://github.com/ua-datalab/Workshops/wiki/Data-Wrangling-101:-Pandas-in-Action
+### :notebook: Notes:
+https://github.com/ua-datalab/Workshops/wiki/Data-Wrangling-101:-Pandas-in-Action
 
-### 💻 Code: https://github.com/ua-datalab/Workshops/blob/main/Data_Wrangling_101_Pandas_in_Action/Data_Wrangling_101_Pandas_in_Action.ipynb
+### 💻 Code:
+https://github.com/ua-datalab/Workshops/blob/main/Data_Wrangling_101_Pandas_in_Action/Data_Wrangling_101_Pandas_in_Action.ipynb
 
 ### :video_camera: Link to Zoom recording (10-10-2023) 
 
@@ -20,9 +22,9 @@ Pandas can read a wide variety of data formats, such as [comma separated values 
 
 ***
 
-**Learning Objetives**
+**Learning Objectives**
 
-* Introduction to data structures
+* Introduction to Pandas data structures
 * How to create a DataFrame data structure
 * Reading input data files into a DataFrame
 * DataFrame indexing
@@ -41,11 +43,11 @@ Pandas can read a wide variety of data formats, such as [comma separated values 
 The [Pandas Python Library](https://en.wikipedia.org/wiki/Pandas_(software)) was developed in 2008 by [Wes McKinney](https://en.wikipedia.org/wiki/Wes_McKinney), for performing data manipulation and analysis. Pandas uses data structures and functions for manipulating numerical tables and time series. 
 
 
-***What is a DataFrame?***. It is a two-dimensional, size-mutable, potentially heterogeneous tabular data.
+***What is a DataFrame?*** It is a two-dimensional, size-mutable, potentially heterogeneous tabular data structure.
 
 ![dataframe](https://user-images.githubusercontent.com/97635720/155039557-4ab98001-917a-45ea-b74b-31c057a8a4d0.png)
  
-We will again use Google Colab where the Pandas is included in the available software libraries like [NumPy](https://en.wikipedia.org/wiki/NumPy) and [Matplotlib](https://en.wikipedia.org/wiki/Matplotlib) used in the previous two weeks. 
+We will again use Google Colab where the Pandas is included in the available software libraries like [NumPy](https://en.wikipedia.org/wiki/NumPy) and [Matplotlib](https://en.wikipedia.org/wiki/Matplotlib) used in the previous week. 
   
 
 
@@ -135,6 +137,7 @@ We list a small collection of repositories having available datasets for practic
 ### Pandas Cheat Sheets
 
 * [General Cheat Sheet](https://pandas.pydata.org/Pandas_Cheat_Sheet.pdf)
+* [Pandas Cookbook](https://pandas.pydata.org/docs/user_guide/cookbook.html)
 
 ### General References.
 
@@ -148,7 +151,7 @@ We list a small collection of repositories having available datasets for practic
 
 
 Created: 01/30/2022 (C. Lizarraga); 
-Last update: 10/03/2023 (B. Huppenthal)
+Last update: 10/09/2023 (B. Huppenthal)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
