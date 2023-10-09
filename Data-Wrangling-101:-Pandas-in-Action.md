@@ -1,4 +1,4 @@
-## Introduction to the Pandas Library
+## Data Wrangling 101: Pandas in Action
 
 :notebook: These notes: **https://github.com/ua-datalab/Workshops/blob/main/Introduction-to-Pandas/pandas-intro.ipynb**
 
