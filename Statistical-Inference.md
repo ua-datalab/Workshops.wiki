@@ -6,7 +6,7 @@ UA DATALAB WORKSHOP SERIES, FALL 2023
 
 📓 These notes: https://github.com/ua-datalab/Workshops/wiki/Statistical-Inference/
 
-💻 Codebase with examples: 
+💻 Codebase with examples: [Statistical_Inference.ipynb](https://github.com/ua-datalab/Workshops/blob/main/Statistical_Inference/Statistical_Inference.ipynb)
 
 [📹 Link to Zoom recording]() - (10-17-2023)
 
@@ -152,7 +152,7 @@ If an average of 10 cars pass per minute at an intersection, the Poisson distrib
 
 ***
 
-Created: 10-04-2023; Updated: 10-04-2023
+Created: 10-04-2023; Updated: 10-09-2023
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
