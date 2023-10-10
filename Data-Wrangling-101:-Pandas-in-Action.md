@@ -1,12 +1,13 @@
 ## Data Wrangling 101: Pandas in Action
 
+***
 ### :notebook: Notes:
 https://github.com/ua-datalab/Workshops/wiki/Data-Wrangling-101:-Pandas-in-Action
 
-### 💻 Code:
+💻 Code:
 https://github.com/ua-datalab/Workshops/blob/main/Data_Wrangling_101_Pandas_in_Action/Data_Wrangling_101_Pandas_in_Action.ipynb
 
-### :video_camera: Link to Zoom recording (10-10-2023) 
+ :video_camera: [Link to Zoom recording](https://arizona.zoom.us/rec/share/qJroJ0ZpGJrx7COBBE4Vkw5EuVYs0l7q0X3i1ZFaG3WY67KBPMsADHb1ulZMcew-.zeCTYDwRtFSSxl7l) (10-10-2023) 
 
 ![Pandas Library](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Pandas_logo.svg/320px-Pandas_logo.svg.png)
 
