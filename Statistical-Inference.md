@@ -77,7 +77,24 @@ Here are key points about Seaborn:
 
 ***
 
+## Probability distributions
 
+In [probability theory](https://en.wikipedia.org/wiki/Probability_theory) and [statistics](https://en.wikipedia.org/wiki/Statistics), a [probability distribution](https://en.wikipedia.org/wiki/Probability_distribution) is the mathematical function that gives the probabilities of occurrence of different possible outcomes for an experiment. It is a mathematical description of a [random phenomenon](https://en.wikipedia.org/wiki/Random_variable) in terms of its [sample space](https://en.wikipedia.org/wiki/Sample_space) and the [probabilities of events](https://en.wikipedia.org/wiki/Outcome_(probability)).
+
+### Continuous probability distribution functions
+
+* [Normal distribution](https://en.wikipedia.org/wiki/Normal_distribution)
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Standard_deviation_diagram.svg/640px-Standard_deviation_diagram.svg.png" width=480>
+
+The general form of its probability density function is
+
+$$
+f(x | \mu, \sigma^2) = \frac{1}{\sqrt{2\pi\sigma^2}} e^{-\frac{(x-\mu)^2}{2\sigma^2}}
+$$
+
+The parameter 
+$\mu$  is the mean or expectation of the distribution (and also its median and mode), while the paramet
 
 ***
 
