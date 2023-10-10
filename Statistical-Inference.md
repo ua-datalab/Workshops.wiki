@@ -11,11 +11,10 @@ UA DATALAB WORKSHOP SERIES, FALL 2023
 [📹 Link to Zoom recording]() - (10-17-2023)
 
 *** 
-<img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*oyX3i6zDjjvdy2IVRa-oAw.png" width=480>
+
+<img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*oyX3i6zDjjvdy2IVRa-oAw.png" width=640>
 
 (Image credit: Florian Geiser, Towards AI Medium)
-
-<img src="https://www.statsmodels.org/stable/_images/statsmodels-logo-v2-horizontal.svg" width=840>
 
 ***
 
@@ -27,9 +26,9 @@ Here are key points to understand about statistical inference:
 
 - Types of Statistical Inference: There are two main types of statistical inference:
 
-    - [**Descriptive Statistics**](https://en.wikipedia.org/wiki/Descriptive_statistics): This aspect involves summarizing and describing data using measures like [mean](https://en.wikipedia.org/wiki/Mean), [median](https://en.wikipedia.org/wiki/Median), and [standard deviation](https://en.wikipedia.org/wiki/Standard_deviation), but it doesn't make predictions or inferences about the population.
+    - [Descriptive Statistics](https://en.wikipedia.org/wiki/Descriptive_statistics): This aspect involves summarizing and describing data using measures like [mean](https://en.wikipedia.org/wiki/Mean), [median](https://en.wikipedia.org/wiki/Median), and [standard deviation](https://en.wikipedia.org/wiki/Standard_deviation), but it doesn't make predictions or inferences about the population.
 
-   - [**Inferential Statistics**](https://en.wikipedia.org/wiki/Statistical_inference): This includes hypothesis testing, confidence intervals, regression analysis, and more. It aims to make predictions, [test hypotheses](https://en.wikipedia.org/wiki/Statistical_hypothesis_testing), and draw conclusions about the population.
+   - [Inferential Statistics](https://en.wikipedia.org/wiki/Statistical_inference): This includes hypothesis testing, confidence intervals, regression analysis, and more. It aims to make predictions, [test hypotheses](https://en.wikipedia.org/wiki/Statistical_hypothesis_testing), and draw conclusions about the population.
 
 - Procedure: Statistical inference typically involves several steps, including [data collection](https://en.wikipedia.org/wiki/Data_collection), [hypothesis formulation](https://en.wikipedia.org/wiki/Statistical_hypothesis_testing), [statistical analysis](https://en.wikipedia.org/wiki/Data_analysis), and drawing conclusions.
 
@@ -38,6 +37,9 @@ Here are key points to understand about statistical inference:
 Statistical inference is a cornerstone of data science, enabling professionals to extract meaningful insights and make informed choices from data.
 
 ***
+
+<img src="https://www.statsmodels.org/stable/_images/statsmodels-logo-v2-horizontal.svg" width=480>
+
 ## Statsmodels
 
 [Statsmodels](https://www.statsmodels.org/stable/index.html) is a Python package that plays a crucial role in statistical modeling and analysis. It offers a wide range of functionalities for estimating various statistical models and conducting statistical analysis. 
