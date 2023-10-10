@@ -38,7 +38,7 @@ Statistical inference is a cornerstone of data science, enabling professionals t
 
 ***
 
-<img src="https://www.statsmodels.org/stable/_images/statsmodels-logo-v2-horizontal.svg" width=480>
+<img src="https://www.statsmodels.org/stable/_images/statsmodels-logo-v2-horizontal.svg" width=400>
 
 ## Statsmodels
 
@@ -58,23 +58,26 @@ Here's a concise overview of Statsmodels:
 Statsmodels is a valuable tool for anyone working with data analysis and statistical modeling in Python. You can find detailed documentation and examples on the official Statsmodels website
 ***
 
-<img src="https://seaborn.pydata.org/_images/logo-wide-lightbg.svg" width=480>
+<img src="https://seaborn.pydata.org/_images/logo-wide-lightbg.svg" width=400>
 
-Seaborn is a Python library for statistical data visualization. It is designed to work seamlessly with pandas DataFrames and is built on top of Matplotlib, making it a powerful tool for creating attractive and informative statistical graphics.
+[Seaborn](https://seaborn.pydata.org/) is a Python library for statistical data visualization. It is designed to work seamlessly with [pandas DataFrames](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html) and is built on top of [Matplotlib](https://matplotlib.org/), making it a powerful tool for creating attractive and informative statistical graphics.
 
 
 Here are key points about Seaborn:
 
+- [Statistical Visualization](https://seaborn.pydata.org/examples/index.html): Seaborn specializes in creating statistical visualizations. It provides a high-level interface for drawing informative and attractive statistical graphics.
 
-Statistical Visualization: Seaborn specializes in creating statistical visualizations. It provides a high-level interface for drawing informative and attractive statistical graphics.
+- [Integration with Pandas](https://pandas.pydata.org/docs/user_guide/index.html#user-guide): Seaborn works well with pandas DataFrames, allowing you to easily visualize data stored in pandas structures.
 
-Integration with Pandas: Seaborn works well with pandas DataFrames, allowing you to easily visualize data stored in pandas structures.
+- [Built on Matplotlib](https://matplotlib.org/stable/gallery/index.html): Seaborn utilizes Matplotlib underneath for plotting, which means you can customize and fine-tune your plots using Matplotlib functions if needed.
 
-Built on Matplotlib: Seaborn utilizes Matplotlib underneath for plotting, which means you can customize and fine-tune your plots using Matplotlib functions if needed.
+- [Default Styles](https://python-graph-gallery.com/104-seaborn-themes/) and [Palettes](https://seaborn.pydata.org/tutorial/color_palettes.html): Seaborn comes with beautiful default styles and color palettes, making it effortless to create visually appealing plots.
 
-Default Styles and Palettes: Seaborn comes with beautiful default styles and color palettes, making it effortless to create visually appealing plots.
+- Widely Used in Data Science: It is commonly used in data science and machine learning tasks for visualizing data distributions, relationships, and patterns.
 
-Widely Used in Data Science: It is commonly used in data science and machine learning tasks for visualizing data distributions, relationships, and patterns.
+***
+
+
 
 ***
 
