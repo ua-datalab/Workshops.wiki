@@ -55,6 +55,26 @@ Here are some key points:
 
 Overall, EDA helps understand the structure and content of a dataset, guiding subsequent analysis techniques.
 
+***
+
+<img src="https://seaborn.pydata.org/_images/logo-wide-lightbg.svg" width=400>
+
+[Seaborn](https://seaborn.pydata.org/) is a Python library for statistical data visualization. It is designed to work seamlessly with [pandas DataFrames](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html) and is built on top of [Matplotlib](https://matplotlib.org/), making it a powerful tool for creating attractive and informative statistical graphics.
+
+Here are key points about Seaborn:
+
+- [Statistical Visualization](https://seaborn.pydata.org/examples/index.html): Seaborn specializes in creating statistical visualizations. It provides a high-level interface for drawing informative and attractive statistical graphics.
+
+- [Integration with Pandas](https://pandas.pydata.org/docs/user_guide/index.html#user-guide): Seaborn works well with pandas DataFrames, allowing you to easily visualize data stored in pandas structures.
+
+- [Built on Matplotlib](https://matplotlib.org/stable/gallery/index.html): Seaborn utilizes Matplotlib underneath for plotting, which means you can customize and fine-tune your plots using Matplotlib functions if needed.
+
+- [Default Styles](https://python-graph-gallery.com/104-seaborn-themes/) and [Palettes](https://seaborn.pydata.org/tutorial/color_palettes.html): Seaborn comes with beautiful default styles and color palettes, making it effortless to create visually appealing plots.
+
+- Widely Used in Data Science: It is commonly used in data science and machine learning tasks for visualizing data distributions, relationships, and patterns.
+
+***
+
 ### Low-code Exploratory Data Tools
 
 For reading and [cleaning data](https://en.wikipedia.org/wiki/Data_cleansing), as well as for doing [data analysis](https://en.wikipedia.org/wiki/Data_analysis), the [Pandas Python Library](https://pandas.pydata.org/) is the preferred choice for every day data science tasks. Pandas also includes a set of [essential visualization functions](https://pandas.pydata.org/docs/reference/plotting.html) to explore the dataset properties.
@@ -112,24 +132,6 @@ Here's a concise overview of Statsmodels:
 
 
 Statsmodels is a valuable tool for anyone working with data analysis and statistical modeling in Python. You can find detailed documentation and examples on the official Statsmodels website
-***
-
-<img src="https://seaborn.pydata.org/_images/logo-wide-lightbg.svg" width=400>
-
-[Seaborn](https://seaborn.pydata.org/) is a Python library for statistical data visualization. It is designed to work seamlessly with [pandas DataFrames](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html) and is built on top of [Matplotlib](https://matplotlib.org/), making it a powerful tool for creating attractive and informative statistical graphics.
-
-
-Here are key points about Seaborn:
-
-- [Statistical Visualization](https://seaborn.pydata.org/examples/index.html): Seaborn specializes in creating statistical visualizations. It provides a high-level interface for drawing informative and attractive statistical graphics.
-
-- [Integration with Pandas](https://pandas.pydata.org/docs/user_guide/index.html#user-guide): Seaborn works well with pandas DataFrames, allowing you to easily visualize data stored in pandas structures.
-
-- [Built on Matplotlib](https://matplotlib.org/stable/gallery/index.html): Seaborn utilizes Matplotlib underneath for plotting, which means you can customize and fine-tune your plots using Matplotlib functions if needed.
-
-- [Default Styles](https://python-graph-gallery.com/104-seaborn-themes/) and [Palettes](https://seaborn.pydata.org/tutorial/color_palettes.html): Seaborn comes with beautiful default styles and color palettes, making it effortless to create visually appealing plots.
-
-- Widely Used in Data Science: It is commonly used in data science and machine learning tasks for visualizing data distributions, relationships, and patterns.
 
 ***
 
