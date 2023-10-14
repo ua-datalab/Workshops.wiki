@@ -18,6 +18,48 @@ UA DATALAB WORKSHOP SERIES, FALL 2023
 
 ***
 
+## Exploratory Data Analysis
+
+[Exploratory Data Analysis (EDA)](https://en.wikipedia.org/wiki/Exploratory_data_analysis) is an important first step in data analysis. 
+
+Here are some key points:
+
+1. **Data Exploration**: EDA involves [summarizing the main characteristics of a dataset](https://en.wikipedia.org/wiki/Summary_statistics), such as data distribution and central tendencies (mean, median) and spread (variance, standard deviation). 
+
+> [John Tukey](https://en.wikipedia.org/wiki/John_Tukey) promoted the five-number summary is a set of [descriptive statistics](https://en.wikipedia.org/wiki/Descriptive_statistics) that provides information about a dataset. 
+> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Michelsonmorley-boxplot.svg/432px-Michelsonmorley-boxplot.svg.png" width=300>
+>
+> (Figure: [Boxplot example](https://en.wikipedia.org/wiki/Box_plot))
+>
+> It consists of the five most important sample [percentiles](https://en.wikipedia.org/wiki/Percentile):
+>
+> * the [sample minimum](https://en.wikipedia.org/wiki/Sample_minimum) (smallest observation)
+> * the [lower quartile](https://en.wikipedia.org/wiki/Quartile) or first quartile
+> * the [median](https://en.wikipedia.org/wiki/Median) (the middle value)
+> * the [upper quartile](https://en.wikipedia.org/wiki/Quartile) or third quartile
+> * the [sample maximum](https://en.wikipedia.org/wiki/Sample_maximum) (largest observation)
+
+2. [**Data Visualization**](https://en.wikipedia.org/wiki/Data_and_information_visualization): Visualizations like [histograms](https://en.wikipedia.org/wiki/Histogram), [box plots](https://en.wikipedia.org/wiki/Box_plot), [scatter plots](https://en.wikipedia.org/wiki/Scatter_plot), and [correlation matrices](https://en.wikipedia.org/wiki/Correlation#Correlation_matrices) are used to represent data patterns and relationships. Visualization aids in identifying [outliers](https://en.wikipedia.org/wiki/Outlier), [trends](https://en.wikipedia.org/wiki/Trend_analysis), and potential insights 
+
+3. [**Data Cleaning**](https://en.wikipedia.org/wiki/Data_cleansing): EDA often includes handling [missing values](https://en.wikipedia.org/wiki/Missing_data), [outliers](https://en.wikipedia.org/wiki/Outlier), and inconsistencies to ensure reliable data.
+
+4. [**Univariate Analysis**](https://en.wikipedia.org/wiki/Univariate_(statistics)): This step focuses on analyzing individual variables, including [summary statistics](https://en.wikipedia.org/wiki/Summary_statistics) and visualizations.
+
+5. [**Bivariate Analysis**](https://en.wikipedia.org/wiki/Bivariate_analysis): EDA examines relationships between pairs of variables to uncover associations.
+
+6. [**Identifying Patterns**](https://en.wikipedia.org/wiki/Pattern_recognition): EDA aims to find [patterns](https://en.wikipedia.org/wiki/Pattern), [trends](https://en.wikipedia.org/wiki/Trend_analysis), or [anomalies](https://en.wikipedia.org/wiki/Anomaly_detection) in the data.
+
+7. [**Hypothesis Generation**](https://en.wikipedia.org/wiki/Statistical_hypothesis_testing): EDA can generate initial hypotheses or research questions.
+
+8. **Communication**: EDA results are presented visually and effectively communicated to stakeholders.
+
+Overall, EDA helps understand the structure and content of a dataset, guiding subsequent analysis techniques.
+
+*** 
+
+
+***
+## Statistical Inference
 [Statistical inference](https://en.wikipedia.org/wiki/Statistical_inference) in data science refers to the process of drawing conclusions or making predictions about a population based on a sample of data. It plays a crucial role in extracting meaningful insights from data. 
 
 Here are key points to understand about statistical inference:
