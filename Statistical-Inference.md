@@ -113,7 +113,7 @@ Here are key points to understand about statistical inference:
 Statistical inference is a cornerstone of data science, enabling professionals to extract meaningful insights and make informed choices from data.
 
 ***
-
+>
 >
 > <img src="https://www.statsmodels.org/stable/_images/statsmodels-logo-v2-horizontal.svg" width=400>
 > 
@@ -124,7 +124,7 @@ Statistical inference is a cornerstone of data science, enabling professionals t
 > Here's a concise overview of Statsmodels:
 >
 > * [Statistical Modeling](https://en.wikipedia.org/wiki/Statistical_model): Statsmodels provides classes and functions for estimating diverse [statistical models](https://en.wikipedia.org/wiki/Statistical_model#). These models encompass [linear](https://en.wikipedia.org/wiki/Linear_regression) and [non-linear regression](https://en.wikipedia.org/wiki/Nonlinear_regression), [generalized linear models](https://en.wikipedia.org/wiki/Generalized_linear_model), [time-series analysis](https://en.wikipedia.org/wiki/Time_series), and more.
-
+>
 > * [Statistical Testing](https://en.wikipedia.org/wiki/Statistical_hypothesis_testing): It includes advanced functions for statistical testing. This is essential for hypothesis testing, assessing model fit, and making statistical inferences from data.
 > 
 > * [Data Exploration](https://en.wikipedia.org/wiki/Data_exploration): Statsmodels facilitates statistical data exploration. You can use it to explore the relationships between variables, visualize data, and gain insights into the underlying statistical properties.
@@ -132,7 +132,7 @@ Statistical inference is a cornerstone of data science, enabling professionals t
 > * Complement to [SciPy](https://scipy.org/): While [SciPy](https://en.wikipedia.org/wiki/SciPy) offers a foundation for scientific computing, Statsmodels complements it by focusing on statistical computations. It's particularly useful for researchers, data scientists, and statisticians.
 >
 > Statsmodels is a valuable tool for anyone working with data analysis and statistical modeling in Python. You can find detailed documentation and examples on the [official Statsmodels website](https://www.statsmodels.org/stable/distributions.html).
-
+>
 ***
 
 ## [Probability distributions](https://en.wikipedia.org/wiki/Probability_distribution)
