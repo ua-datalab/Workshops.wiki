@@ -56,8 +56,10 @@ Here are some key points:
 Overall, EDA helps understand the structure and content of a dataset, guiding subsequent analysis techniques.
 
 ***
-
+>
 > <img src="https://seaborn.pydata.org/_images/logo-wide-lightbg.svg" width=400>
+>
+> ### Seaborn
 >
 > [Seaborn](https://seaborn.pydata.org/) is a Python library for statistical data visualization. It is designed to work seamlessly with [pandas DataFrames](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html) and is built on top of [Matplotlib](https://matplotlib.org/), making it a powerful tool for creating attractive and informative statistical graphics.
 >
