@@ -55,10 +55,24 @@ Here are some key points:
 
 Overall, EDA helps understand the structure and content of a dataset, guiding subsequent analysis techniques.
 
-*** 
+### Low-code Exploratory Data Tools
 
+For reading and [cleaning data](https://en.wikipedia.org/wiki/Data_cleansing), as well as for doing [data analysis](https://en.wikipedia.org/wiki/Data_analysis), the [Pandas Python Library](https://pandas.pydata.org/) is the preferred choice for every day data science tasks. Pandas also includes a set of [essential visualization functions](https://pandas.pydata.org/docs/reference/plotting.html) to explore the dataset properties.
+
+We will present a small collection of open source software Python tools that will facilitate us carrying out an [Exploratory Data Analysis](https://en.wikipedia.org/wiki/Exploratory_data_analysis) of a dataset with a small amount of coding necessary.
+
+### Examples of Exploratory Data Analysis
+
+* [Exploratory Data Analysis with Pandas](https://github.com/clizarraga-UAD7/Notebooks/blob/main/ExploratoryDataAnalysisExample.ipynb)
+* [Introduction to Low Code Exploratory Tools](https://github.com/clizarraga-UAD7/Notebooks/blob/main/IntroLowCodeEDA.ipynb)
+
+### References
+
+* [Exploratory Data Analysis](https://github.com/clizarraga-UAD7/Workshops/wiki/Exploratory-Data-Analysis)
+* [Low-code Data Exploration Tools](https://github.com/clizarraga-UAD7/Workshops/wiki/Low-code-Data-Exploration-Tools)
 
 ***
+
 ## Statistical Inference
 [Statistical inference](https://en.wikipedia.org/wiki/Statistical_inference) in data science refers to the process of drawing conclusions or making predictions about a population based on a sample of data. It plays a crucial role in extracting meaningful insights from data. 
 
