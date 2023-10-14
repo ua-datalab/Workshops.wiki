@@ -57,22 +57,22 @@ Overall, EDA helps understand the structure and content of a dataset, guiding su
 
 ***
 
-<img src="https://seaborn.pydata.org/_images/logo-wide-lightbg.svg" width=400>
-
-[Seaborn](https://seaborn.pydata.org/) is a Python library for statistical data visualization. It is designed to work seamlessly with [pandas DataFrames](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html) and is built on top of [Matplotlib](https://matplotlib.org/), making it a powerful tool for creating attractive and informative statistical graphics.
-
-Here are key points about Seaborn:
-
-- [Statistical Visualization](https://seaborn.pydata.org/examples/index.html): Seaborn specializes in creating statistical visualizations. It provides a high-level interface for drawing informative and attractive statistical graphics.
-
-- [Integration with Pandas](https://pandas.pydata.org/docs/user_guide/index.html#user-guide): Seaborn works well with pandas DataFrames, allowing you to easily visualize data stored in pandas structures.
-
-- [Built on Matplotlib](https://matplotlib.org/stable/gallery/index.html): Seaborn utilizes Matplotlib underneath for plotting, which means you can customize and fine-tune your plots using Matplotlib functions if needed.
-
-- [Default Styles](https://python-graph-gallery.com/104-seaborn-themes/) and [Palettes](https://seaborn.pydata.org/tutorial/color_palettes.html): Seaborn comes with beautiful default styles and color palettes, making it effortless to create visually appealing plots.
-
-- Widely Used in Data Science: It is commonly used in data science and machine learning tasks for visualizing data distributions, relationships, and patterns.
-
+> <img src="https://seaborn.pydata.org/_images/logo-wide-lightbg.svg" width=400>
+>
+> [Seaborn](https://seaborn.pydata.org/) is a Python library for statistical data visualization. It is designed to work seamlessly with [pandas DataFrames](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html) and is built on top of [Matplotlib](https://matplotlib.org/), making it a powerful tool for creating attractive and informative statistical graphics.
+>
+>Here are key points about Seaborn:
+>
+> - [Statistical Visualization](https://seaborn.pydata.org/examples/index.html): Seaborn specializes in creating statistical visualizations. It provides a high-level interface for drawing informative and attractive statistical graphics.
+>
+> - [Integration with Pandas](https://pandas.pydata.org/docs/user_guide/index.html#user-guide): Seaborn works well with pandas DataFrames, allowing you to easily visualize data stored in pandas structures.
+> 
+> - [Built on Matplotlib](https://matplotlib.org/stable/gallery/index.html): Seaborn utilizes Matplotlib underneath for plotting, which means you can customize and fine-tune your plots using Matplotlib functions if needed.
+> 
+> - [Default Styles](https://python-graph-gallery.com/104-seaborn-themes/) and [Palettes](https://seaborn.pydata.org/tutorial/color_palettes.html): Seaborn comes with beautiful default styles and color palettes, making it effortless to create visually appealing plots.
+> 
+> - Widely Used in Data Science: It is commonly used in data science and machine learning tasks for visualizing data distributions, relationships, and patterns.
+>
 ***
 
 ### Low-code Exploratory Data Tools
@@ -114,28 +114,28 @@ Statistical inference is a cornerstone of data science, enabling professionals t
 
 ***
 
-<img src="https://www.statsmodels.org/stable/_images/statsmodels-logo-v2-horizontal.svg" width=400>
+>
+> <img src="https://www.statsmodels.org/stable/_images/statsmodels-logo-v2-horizontal.svg" width=400>
+> 
+> ## Statsmodels
+>
+> [Statsmodels](https://www.statsmodels.org/stable/index.html) is a Python package that plays a crucial role in statistical modeling and analysis. It offers a wide range of functionalities for estimating various statistical models and conducting statistical analysis. 
+>
+> Here's a concise overview of Statsmodels:
+>
+> * [Statistical Modeling](https://en.wikipedia.org/wiki/Statistical_model): Statsmodels provides classes and functions for estimating diverse [statistical models](https://en.wikipedia.org/wiki/Statistical_model#). These models encompass [linear](https://en.wikipedia.org/wiki/Linear_regression) and [non-linear regression](https://en.wikipedia.org/wiki/Nonlinear_regression), [generalized linear models](https://en.wikipedia.org/wiki/Generalized_linear_model), [time-series analysis](https://en.wikipedia.org/wiki/Time_series), and more.
 
-## Statsmodels
-
-[Statsmodels](https://www.statsmodels.org/stable/index.html) is a Python package that plays a crucial role in statistical modeling and analysis. It offers a wide range of functionalities for estimating various statistical models and conducting statistical analysis. 
-
-Here's a concise overview of Statsmodels:
-
-* [Statistical Modeling](https://en.wikipedia.org/wiki/Statistical_model): Statsmodels provides classes and functions for estimating diverse [statistical models](https://en.wikipedia.org/wiki/Statistical_model#). These models encompass [linear](https://en.wikipedia.org/wiki/Linear_regression) and [non-linear regression](https://en.wikipedia.org/wiki/Nonlinear_regression), [generalized linear models](https://en.wikipedia.org/wiki/Generalized_linear_model), [time-series analysis](https://en.wikipedia.org/wiki/Time_series), and more.
-
-* [Statistical Testing](https://en.wikipedia.org/wiki/Statistical_hypothesis_testing): It includes advanced functions for statistical testing. This is essential for hypothesis testing, assessing model fit, and making statistical inferences from data.
-
-* [Data Exploration](https://en.wikipedia.org/wiki/Data_exploration): Statsmodels facilitates statistical data exploration. You can use it to explore the relationships between variables, visualize data, and gain insights into the underlying statistical properties.
-
-* Complement to SciPy: While SciPy offers a foundation for scientific computing, Statsmodels complements it by focusing on statistical computations. It's particularly useful for researchers, data scientists, and statisticians.
-
-
-Statsmodels is a valuable tool for anyone working with data analysis and statistical modeling in Python. You can find detailed documentation and examples on the official Statsmodels website
+> * [Statistical Testing](https://en.wikipedia.org/wiki/Statistical_hypothesis_testing): It includes advanced functions for statistical testing. This is essential for hypothesis testing, assessing model fit, and making statistical inferences from data.
+> 
+> * [Data Exploration](https://en.wikipedia.org/wiki/Data_exploration): Statsmodels facilitates statistical data exploration. You can use it to explore the relationships between variables, visualize data, and gain insights into the underlying statistical properties.
+> 
+> * Complement to [SciPy](https://scipy.org/): While [SciPy](https://en.wikipedia.org/wiki/SciPy) offers a foundation for scientific computing, Statsmodels complements it by focusing on statistical computations. It's particularly useful for researchers, data scientists, and statisticians.
+>
+> Statsmodels is a valuable tool for anyone working with data analysis and statistical modeling in Python. You can find detailed documentation and examples on the [official Statsmodels website](https://www.statsmodels.org/stable/distributions.html).
 
 ***
 
-## Probability distributions
+## [Probability distributions](https://en.wikipedia.org/wiki/Probability_distribution)
 
 In [probability theory](https://en.wikipedia.org/wiki/Probability_theory) and [statistics](https://en.wikipedia.org/wiki/Statistics), a [probability distribution](https://en.wikipedia.org/wiki/Probability_distribution) is the mathematical function that gives the probabilities of occurrence of different possible outcomes for an experiment. It is a mathematical description of a [random phenomenon](https://en.wikipedia.org/wiki/Random_variable) in terms of its [sample space](https://en.wikipedia.org/wiki/Sample_space) and the [probabilities of events](https://en.wikipedia.org/wiki/Outcome_(probability)).
 
