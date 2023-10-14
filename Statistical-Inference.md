@@ -26,6 +26,7 @@ Here are some key points:
 
 1. **Data Exploration**: EDA involves [summarizing the main characteristics of a dataset](https://en.wikipedia.org/wiki/Summary_statistics), such as data distribution and central tendencies (mean, median) and spread (variance, standard deviation). 
 
+***
 > [John Tukey](https://en.wikipedia.org/wiki/John_Tukey) promoted the five-number summary is a set of [descriptive statistics](https://en.wikipedia.org/wiki/Descriptive_statistics) that provides information about a dataset. 
 > <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Michelsonmorley-boxplot.svg/432px-Michelsonmorley-boxplot.svg.png" width=300>
 >
@@ -38,6 +39,7 @@ Here are some key points:
 > * the [median](https://en.wikipedia.org/wiki/Median) (the middle value)
 > * the [upper quartile](https://en.wikipedia.org/wiki/Quartile) or third quartile
 > * the [sample maximum](https://en.wikipedia.org/wiki/Sample_maximum) (largest observation)
+***
 
 2. [**Data Visualization**](https://en.wikipedia.org/wiki/Data_and_information_visualization): Visualizations like [histograms](https://en.wikipedia.org/wiki/Histogram), [box plots](https://en.wikipedia.org/wiki/Box_plot), [scatter plots](https://en.wikipedia.org/wiki/Scatter_plot), and [correlation matrices](https://en.wikipedia.org/wiki/Correlation#Correlation_matrices) are used to represent data patterns and relationships. Visualization aids in identifying [outliers](https://en.wikipedia.org/wiki/Outlier), [trends](https://en.wikipedia.org/wiki/Trend_analysis), and potential insights 
 
