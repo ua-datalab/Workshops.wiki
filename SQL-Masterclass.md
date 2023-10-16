@@ -22,10 +22,10 @@ Instructor: Ankit Pal
 When: Monday Oct. 16th. 1 PM
 Where: Virtual
 
-(10-16-2023)
+
 
 PART 1: [Zoom recording]() / 
-SQL workshop [Jupyter Notebook](https://github.com/ua-datalab/Workshops/blob/main/SQL_Masterclass/A_SQL_Masterclass_Part_1_.ipynb) 
+SQL workshop [Jupyter Notebook](https://github.com/ua-datalab/Workshops/blob/main/SQL_Masterclass/A_SQL_Masterclass_Part_1_.ipynb)  (10-16-2023)
 
 PART 2: Zoom recording / SQL workshop Jupyter Notebook
 
