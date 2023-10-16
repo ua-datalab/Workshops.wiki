@@ -19,10 +19,6 @@ Learning Objectives:
 - Impress in interviews with your advanced SQL skills.
 
 Instructor: Ankit Pal 
-When: Monday Oct. 16th. 1 PM
-Where: Virtual
-
-
 
 Part 1: [Zoom recording]() / 
 SQL workshop [Jupyter Notebook](https://github.com/ua-datalab/Workshops/blob/main/SQL_Masterclass/A_SQL_Masterclass_Part_1_.ipynb)  (10-16-2023)
