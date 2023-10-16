@@ -1,6 +1,6 @@
 ## SQL materials.
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/5/57/RDBMS_structure.png" width=640>
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/57/RDBMS_structure.png" width=480>
 
 ***
 
