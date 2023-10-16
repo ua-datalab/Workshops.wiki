@@ -24,10 +24,10 @@ Where: Virtual
 
 
 
-PART 1: [Zoom recording]() / 
+Part 1: [Zoom recording]() / 
 SQL workshop [Jupyter Notebook](https://github.com/ua-datalab/Workshops/blob/main/SQL_Masterclass/A_SQL_Masterclass_Part_1_.ipynb)  (10-16-2023)
 
-PART 2: Zoom recording / SQL workshop Jupyter Notebook
+Part 2: Zoom recording / SQL workshop Jupyter Notebook
 
 *** 
 
