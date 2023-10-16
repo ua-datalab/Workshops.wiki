@@ -1,5 +1,9 @@
 ## SQL materials.
 
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/57/RDBMS_structure.png" width=640>
+
+***
+
 ### A SQL Masterclass: Research & Interview Focused Workshop
 
 Become an SQL knowledgeable with our two-part sessions.
