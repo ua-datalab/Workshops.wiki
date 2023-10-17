@@ -175,7 +175,7 @@ $$
 The parameter 
 $\mu$  is the mean or expectation of the distribution (and also its median and mode), while the parameter $\sigma$ is its standard deviation.
 
-The [Central Limit Theorem](https://en.wikipedia.org/wiki/Central_limit_theorem) tells us that the sum of many independent and identically distributed variables approximates a normal distribution. These distributions are characterized by a mean and standard deviation, and everything from human height, IQ scores, and even the velocities of gas molecules follow a normal distribution.
+The [Central Limit Theorem](https://en.wikipedia.org/wiki/Central_limit_theorem) tells us that the sum of many independent and identically distributed variables approximates a normal distribution. These distributions are characterized by a mean and standard deviation, and everything from human height, IQ scores, and even the velocities of gas molecules follow a normal distribution ([See more examples](https://www.statology.org/example-of-normal-distribution/))
 
 #### [Log-normal distribution](https://en.wikipedia.org/wiki/Log-normal_distribution)
 
@@ -206,7 +206,7 @@ $$
 
 The exponential distribution is a continuous probability distribution that often concerns the amount of time until some specific event happens. It is a process in which events happen continuously and independently at a constant average rate. 
 
-Example of this type of process is the radioactive decay of certain chemical elements, or the time (starting now) until an earthquake occurs, or the time until a device fails. 
+Example of this type of process is the radioactive decay of certain chemical elements, or the time (starting now) until an earthquake occurs, or the time until a device fails ([See more examples](https://www.statology.org/exponential-distribution-real-life-examples/))
 
 ### [Discrete probability distributions](https://en.wikipedia.org/wiki/Probability_distribution#Discrete_probability_distribution)
 
@@ -222,7 +222,7 @@ $$
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Uniform_discrete_pmf_svg.svg/640px-Uniform_discrete_pmf_svg.svg.png" width=480>
 
-All outcomes have the same probability. In the continuous case, the probability density function is flat between the minimum and maximum values. Rolling a fair die or choosing a card from a well-shuffled deck follows uniform distributions.
+All outcomes have the same probability. In the continuous case, the probability density function is flat between the minimum and maximum values. Rolling a fair die or choosing a card from a well-shuffled deck follows uniform distributions ([See more examples](https://www.statology.org/uniform-distribution-real-life-examples/)).
 
 #### [Poisson distribution](https://en.wikipedia.org/wiki/Poisson_distribution)
 
@@ -237,7 +237,7 @@ $$
 $k$ is the number of occurrences ($k = 0,1,2,3, \ldots)$ and $\lambda$ is the mean.
 
 The Poisson distribution models the number of times a radioactive atom decays in a given period of time, or the number of cars that pass a given point in a given period of time.
-If an average of 10 cars pass per minute at an intersection, the Poisson distribution can estimate the probability that 15 cars pass in the next minute. Similarly, in sports such as hockey or soccer, where goals are infrequent, the distribution can be used to model the number of goals scored by each team.
+If an average of 10 cars pass per minute at an intersection, the Poisson distribution can estimate the probability that 15 cars pass in the next minute. Similarly, in sports such as hockey or soccer, where goals are infrequent, the distribution can be used to model the number of goals scored by each team ([See more examples](https://www.statology.org/poisson-distribution-real-life-examples/)).
 
 #### [Binomial distribution](https://en.wikipedia.org/wiki/Binomial_distribution)
 
@@ -265,7 +265,7 @@ $$
 \binom{n}{k} = \frac{n!}{k! (n-k)!}
 $$
 
-The binomial random variable represents the number of successes(r) in n successive independent trials of a Bernoulli experiment.
+The binomial random variable represents the number of successes(r) in n successive independent trials of a Bernoulli experiment ([See more examples](https://www.statology.org/binomial-distribution-real-life-examples/)).
 
 
 [**See Jupyter Notebook Example**](https://github.com/ua-datalab/Workshops/blob/main/Statistical_Inference/Statistical_Inference.ipynb)
