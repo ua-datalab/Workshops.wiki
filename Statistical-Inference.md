@@ -116,11 +116,23 @@ Here are key points to understand about statistical inference:
 - Importance in [Data Science](https://en.wikipedia.org/wiki/Data_science): Statistical inference is fundamental in data science as it allows data scientists to make data-driven decisions, test hypotheses, and assess the significance of results.
 
 Statistical inference is a cornerstone of data science, enabling professionals to extract meaningful insights and make informed choices from data.
+***
+
+## Doing Statistics with Python
+
+When working with statistics within Python, several essential packages are commonly used for data analysis and statistical modeling:
+
+* [Scipy.stats](https://docs.scipy.org/doc/scipy/reference/stats.html). This module contains a large number of probability distributions, summary and frequency statistics, correlation functions and statistical tests, masked statistics, kernel density estimation, quasi-Monte Carlo functionality, and more.
+* [Pandas](https://pandas.pydata.org/): tabular data, time series functionality, interfaces to other statistical languages.
+* [Pingouin](https://pingouin-stats.org/build/html/index.html)
+* [statsmodels](https://www.statsmodels.org/stable/index.html): regression, linear models, time series analysis, extensions to topics also covered by scipy.stats.
+* [PyMC](https://docs.pymc.io/): Bayesian statistical modeling, probabilistic machine learning.
+* [Seaborn](https://seaborn.pydata.org/): statistical data visualization.
 
 ***
 >
 >
-> <img src="https://www.statsmodels.org/stable/_images/statsmodels-logo-v2-horizontal.svg" width=400>
+> <img src="https://www.statsmodels.org/stable/_images/statsmodels-logo-v2-horizontal.svg" width=300>
 > 
 > ## Statsmodels
 >
