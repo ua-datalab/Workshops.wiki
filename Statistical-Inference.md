@@ -286,8 +286,9 @@ The next table summarizes the relationships between the distribution function pa
 
 ## More references
 
-* [Probability & Statistics resources](https://github.com/ua-data7/LearningResources/wiki/Probability-&-Statistics)
-
+* [Probability & Statistics resources](https://github.com/ua-data7/LearningResources/wiki/Probability-&-Statistics), C. Lizárraga, UArizona Data Lab.
+* [Probability & Statistics Cheat Sheet](https://stanford.edu/~shervine/teaching/cme-106/cheatsheet-statistics). Afshine Amidi & Shervine Amidi. 
+* [Understanding Probability Distributions using Python](https://towardsdatascience.com/understanding-probability-distributions-using-python-9eca9c1d9d38) | [Jupyter Notebook](https://github.com/reza-bagheri/probability_distributions/blob/main/probability_distributions.ipynb). Reza Bagheri.
 ***
 
 Created: 10-04-2023 (C. Lizárraga); Updated: 10-16-2023 (C. Lizárraga)
