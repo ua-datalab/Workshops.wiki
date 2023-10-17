@@ -229,11 +229,12 @@ $$
 P(X=k) = \binom{n}{k} \times p^k \times (1-p)^{(n-k)}
 $$
 
-for $k = 0, 1, 2, ..., n$ and where 
+for $k = 0, 1, 2, ..., n$, and where 
 
 $$
 \binom{n}{k} = \frac{n!}{k! (n-k)!}
 $$
+
 The binomial random variable represents the number of successes(r) in n successive independent trials of a Bernoulli experiment.
 
 
