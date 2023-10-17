@@ -23,6 +23,10 @@ Learning Objectives
 
 
 ***
+### SQL Workshop Series
+
+1. [A SQL Masterclass Part 1](https://github.com/ua-datalab/Workshops/wiki/SQL-Masterclass)
+
 ### Other resources
 
 * [Previous workshops](https://workshops-uad7.github.io/)
