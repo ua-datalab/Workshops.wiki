@@ -256,7 +256,7 @@ The binomial random variable represents the number of successes(r) in n successi
 | :--:  | :--: |   :--: |  :--: |  :--: | 
 | Normal | $\mu$ | $\sigma^2$ | 0 | 0 |
 | Exponential | $1/\lambda$ | $1/\lambda^2$ | 2 | 6 |
-| Uniform | $(a + b)/2$ | $(n^2 - 1)/12$ | 0 | $- 6(n^2 + 1)/(5(n^2 - 1)$ | 
+| Uniform | $(a + b)/2$ | $(n^2 - 1)/12$ | 0 | $- 6(n^2 + 1)/5(n^2 - 1)$ | 
 | Poisson | $\lambda$ | $\lambda$ | $1/\sqrt{\lambda}$ | $1/\lambda$ |
 | Binomial | $np$ | $npq$ | $(q-p)/\sqrt{npq}$ | $(1 - 6 pq)/npq$ | 
 
