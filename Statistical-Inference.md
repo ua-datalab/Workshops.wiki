@@ -260,6 +260,10 @@ $$
 
 The binomial random variable represents the number of successes(r) in n successive independent trials of a Bernoulli experiment.
 
+
+[**See Jupyter Notebook Example**](https://github.com/ua-datalab/Workshops/blob/main/Statistical_Inference/Statistical_Inference.ipynb)
+
+
 ***
 
 ## Probability Distribution Functions Summary
@@ -280,7 +284,13 @@ The next table summarizes the relationships between the distribution function pa
 
 ***
 
-Created: 10-04-2023 (C. Lizárraga); Updated: 10-15-2023 (C. Lizárraga)
+## More references
+
+* [Probability & Statistics resources](https://github.com/ua-data7/LearningResources/wiki/Probability-&-Statistics)
+
+***
+
+Created: 10-04-2023 (C. Lizárraga); Updated: 10-16-2023 (C. Lizárraga)
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
