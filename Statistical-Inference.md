@@ -156,6 +156,10 @@ When working with statistics within Python, several essential packages are commo
 
 In [probability theory](https://en.wikipedia.org/wiki/Probability_theory) and [statistics](https://en.wikipedia.org/wiki/Statistics), a [probability distribution](https://en.wikipedia.org/wiki/Probability_distribution) is the mathematical function that gives the probabilities of occurrence of different possible outcomes for an experiment. It is a mathematical description of a [random phenomenon](https://en.wikipedia.org/wiki/Random_variable) in terms of its [sample space](https://en.wikipedia.org/wiki/Sample_space) and the [probabilities of events](https://en.wikipedia.org/wiki/Outcome_(probability)).
 
+You can find a [long list of probability distributions here](https://en.wikipedia.org/wiki/List_of_probability_distributions). Some of these distribution functions are important in several applications, so they have their own names. 
+
+Here, we will address only a small set of them.
+
 ### Continuous probability distribution functions
 
 #### [Normal distribution](https://en.wikipedia.org/wiki/Normal_distribution)
