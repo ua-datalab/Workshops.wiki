@@ -204,7 +204,9 @@ $$
 f(x;\lambda) = \lambda e^{-\lambda x} \quad \text{for } x \geq 0, \lambda > 0
 $$
 
-The exponential distribution is a continuous probability distribution that often concerns the amount of time until some specific event happens. It is a process in which events happen continuously and independently at a constant average rate. Example of this type of process is the radioactive decay of certain chemical elements, or the time (starting now) until an earthquake occurs. 
+The exponential distribution is a continuous probability distribution that often concerns the amount of time until some specific event happens. It is a process in which events happen continuously and independently at a constant average rate. 
+
+Example of this type of process is the radioactive decay of certain chemical elements, or the time (starting now) until an earthquake occurs, or the time until a device fails. 
 
 ### [Discrete probability distributions](https://en.wikipedia.org/wiki/Probability_distribution#Discrete_probability_distribution)
 
