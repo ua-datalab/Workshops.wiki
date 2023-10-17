@@ -213,13 +213,13 @@ If an average of 10 cars pass per minute at an intersection, the Poisson distrib
 
 #### [Binomial distribution]()
 
-Binomial distribution is a probability distribution that summarises the likelihood that a variable will take one of two independent values under a given set of parameters. The distribution is obtained by performing a number of Bernoulli trials.
+Binomial distribution is a probability distribution that summarizes the likelihood that a variable will take one of two independent values under a given set of parameters. The distribution is obtained by performing a number of Bernoulli trials.
 
 A Bernoulli trial is assumed to meet each of these criteria :
 
 * There must be only 2 possible outcomes.
 
-* Each outcome has a fixed probability of occurring. A success has the probability of p, and a failure has the probability of 1 – p.
+* Each outcome has a fixed probability of occurring. A success has the probability of $p$, and a failure has the probability of $1 – p$.
 
 * Each trial is completely independent of all others.
 
@@ -229,6 +229,11 @@ $$
 P(X=k) = \binom{n}{k} \times p^k \times (1-p)^{(n-k)}
 $$
 
+for $k = 0, 1, 2, ..., n$ and where 
+
+$$
+\binom{n}{k} = \frac{n!}{k! (n-k)!}
+$$
 The binomial random variable represents the number of successes(r) in n successive independent trials of a Bernoulli experiment.
 
 
