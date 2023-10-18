@@ -8,7 +8,7 @@ UA DATALAB WORKSHOP SERIES, FALL 2023
 
 💻 Codebase with examples: [Statistical_Inference.ipynb](https://github.com/ua-datalab/Workshops/blob/main/Statistical_Inference/Statistical_Inference.ipynb)
 
-[📹 Link to Zoom recording]() - (10-17-2023)
+[📹 Link to Zoom recording](https://arizona.zoom.us/rec/share/-3hPUfIlDHmm-TvZk2oxk-EYrafTu5zA4yqL5lP0nl8vcp1NddussAQXOMKTyjlI.943CeiYkK2GM7Y0n?startTime=1697573332000) - (10-17-2023)
 
 *** 
 
