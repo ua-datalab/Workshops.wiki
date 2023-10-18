@@ -21,7 +21,7 @@ Learning Objectives:
 Instructor: Ankit Pal 
 
 Part 1: [Zoom recording](https://arizona.zoom.us/rec/share/fZuRxoPuXcQRq5D078bveqhj6pm9XZRnUdxWzvd1ggR8aM9EOmiebt9ydpX7e63y.czKbtAqIHPZZEnqz?startTime=1697486674000) / 
-SQL workshop [Jupyter Notebook](https://github.com/ua-datalab/Workshops/blob/main/SQL_Masterclass/A_SQL_Masterclass_Part_1_.ipynb)  (10-16-2023)
+SQL workshop [Jupyter Notebook](https://github.com/ua-datalab/Workshops/blob/main/A_SQL_Masterclass/A_SQL_Masterclass_Part1.ipynb)  (10-16-2023)
 
 Part 2: Zoom recording / SQL workshop Jupyter Notebook
 
