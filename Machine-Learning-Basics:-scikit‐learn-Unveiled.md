@@ -9,6 +9,7 @@ UA DATALAB WORKSHOP SERIES, FALL 2023
 
 *** 
 
+<img src="https://camo.githubusercontent.com/17bf77bfd725bb52d65708cbce8ac9b747697b070a9683c1e40feddbfa1cab34/68747470733a2f2f692e766173336b2e626c6f672f3777312e6a7067" width=840>
 
 ## A Brief Look at the Machine Learning Landscape
 
@@ -229,7 +230,7 @@ Examples of [Ensemble learning algorithms](https://scikit-learn.org/stable/modul
 ***
 
 Created: 04/24/2022 (C. Lizárraga); 
-Last update: 06/07/2022 (C. Lizárraga)
+Last update: 10/24/2023 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
