@@ -1,8 +1,16 @@
-A brief Machine Learning Landscape
-
 ***
+UA DATALAB WORKSHOP SERIES, FALL 2023
 
-## An Introduction to Machine Learning
+📓 These notes: https://github.com/ua-datalab/Workshops/wiki/Machine-Learning-Basics-Scikit-learn-Unveiled/
+
+💻 Codebase with examples: [Machine_Learning_Basics_Scikit-learn_Unveiled.ipynb](https://github.com/ua-datalab/Workshops/blob/main/Machine_Learning_Basics_Scikit-learn_Unveiled/Machine_Learning_Basics_Scikit_learn_Unveiled.ipynb)
+
+[📹 Link to Zoom recording]()
+
+*** 
+
+
+## A Brief Look at the Machine Learning Landscape
 
 [Machine learning (ML)](https://en.wikipedia.org/wiki/Machine_learning) focuses on the study of computer 
 [algorithms](https://en.wikipedia.org/wiki/Algorithm) that are feed on collections of data, and can be improved automatically or by the intervention of the users. 
