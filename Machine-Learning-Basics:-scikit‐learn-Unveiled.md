@@ -191,7 +191,7 @@ Reinforcement learning focus on finding a balance between exploration (of unchar
 Examples of [Ensemble learning algorithms](https://scikit-learn.org/stable/modules/ensemble.html):
 * [Random Forest](https://en.wikipedia.org/wiki/Random_forest) ([Examples](https://scikit-learn.org/stable/modules/ensemble.html#forests-of-randomized-trees)) is an ensemble learning algorithm used for classification and regression ([Infograph](https://github.com/Avik-Jain/100-Days-Of-ML-Code/raw/master/Info-graphs/Day%2033.jpg)).
 
-<p><img src="https://upload.wikimedia.org/wikipedia/commons/7/76/Random_forest_diagram_complete.png", width=480>
+<p><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Random_forest_explain.png/640px-Random_forest_explain.png", width=480>
 
 * [Boostrap aggregating or Bagging](https://en.wikipedia.org/wiki/Bootstrap_aggregating) ([Examples](https://scikit-learn.org/stable/modules/ensemble.html#bagging-meta-estimator))
 
