@@ -21,6 +21,7 @@ Learning Objectives
 2. [Data Wrangling 101: Pandas in Action](https://github.com/ua-datalab/Workshops/wiki/Data%20Wrangling%20101:%20Pandas%20in%20Action)
 3. [Statistical Inference: The Backbone of Data Science](https://github.com/ua-datalab/Workshops/wiki/Statistical-Inference)
 4. [Machine Learning Basics: Scikit-learn Unveiled](https://github.com/ua-datalab/Workshops/wiki/Machine-Learning-Basics:-scikit%E2%80%90learn-Unveiled)
+5. [Natural Language Processing: Text Mining and Sentiment Analysis](https://github.com/ua-datalab/Workshops/wiki/Natural-Language-Processing:-Text-Mining-and-Sentiment-Analysis)
 
 
 ***
