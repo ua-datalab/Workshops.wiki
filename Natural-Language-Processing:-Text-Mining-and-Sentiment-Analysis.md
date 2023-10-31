@@ -5,7 +5,7 @@
 
 ### 💻 [Google Colab](https://github.com/ua-datalab/Workshops/blob/main/Natural_Language_Processing_Text_Mining_and_Sentiment_Analysis/Natural_Language_Processing_Text_Mining_and_Sentiment_Analysis.ipynb)
 
-### :video_camera: [Link to Zoom recording]() (10-31-2023)
+### :video_camera: [Link to Zoom recording](https://arizona.zoom.us/rec/share/zPdhHe4f2QiMp2gUQ_SG-4keC8bEolyV3H9G8DqKR8c2kirfurN3mO78SIk2VFg.uCpUPVEGNDU3U1rF?startTime=1698784397000) (10-31-2023)
 ***
 
 ![image](https://github.com/ua-datalab/Workshops/blob/main/Natural_Language_Processing_Text_Mining_and_Sentiment_Analysis/NLPWordCloud-1.png)
