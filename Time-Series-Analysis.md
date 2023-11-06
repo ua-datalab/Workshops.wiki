@@ -1,7 +1,7 @@
 
 ## UA DATALAB WORKSHOP SERIES, FALL 2023
 
-📓 These notes: https://github.com/ua-datalab/Workshops/wiki/Statistical-Inference/
+📓 These notes: https://github.com/ua-datalab/Workshops/wiki/Time-Series-Analysis
 
 💻 Codebase with examples: [Jupyter Notebook]()
 
