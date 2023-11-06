@@ -12,7 +12,7 @@ UA DATALAB WORKSHOP SERIES, FALL 2023
 
 ***
 
-<img src="https://ane4bf-datap1.s3-eu-west-1.amazonaws.com/wmocms/s3fs-public/ckeditor/files/Picture1_20.png?xgPgX8oYzDtzAFvgz7Cc3zvbz.YvOaH4" width=840>
+<img src="https://ane4bf-datap1.s3-eu-west-1.amazonaws.com/wmocms/s3fs-public/ckeditor/files/Picture1_20.png?xgPgX8oYzDtzAFvgz7Cc3zvbz.YvOaH4" width=640>
 
 Image credit: [World Meteorological Organization](https://ane4bf-datap1.s3-eu-west-1.amazonaws.com/wmocms/s3fs-public/ckeditor/files/Picture1_20.png?xgPgX8oYzDtzAFvgz7Cc3zvbz.YvOaH4) 
 
