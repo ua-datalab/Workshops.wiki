@@ -1,5 +1,8 @@
+## Time Series Analysis; Forecasting the Future
 
-## UA DATALAB WORKSHOP SERIES, FALL 2023
+***
+
+UA DATALAB WORKSHOP SERIES, FALL 2023
 
 📓 These notes: https://github.com/ua-datalab/Workshops/wiki/Time-Series-Analysis
 
@@ -9,6 +12,7 @@
 
 ***
 
+<img src="https://ane4bf-datap1.s3-eu-west-1.amazonaws.com/wmocms/s3fs-public/ckeditor/files/Picture1_20.png?xgPgX8oYzDtzAFvgz7Cc3zvbz.YvOaH4" width=840>
 
 
 ***
