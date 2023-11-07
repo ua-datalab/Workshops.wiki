@@ -6,7 +6,11 @@ UA DATALAB WORKSHOP SERIES, FALL 2023
 
 📓 These notes: https://github.com/ua-datalab/Workshops/wiki/Time-Series-Analysis
 
-💻 Codebase with examples: [Jupyter Notebook]()
+* [Presentation notes](https://github.com/ua-datalab/Workshops/tree/main/Time_Series_Forecasting)
+
+* [Presentation Slides](https://github.com/ua-datalab/Workshops/blob/main/Time_Series_Forecasting/presentation/timeseries-forecasting.pptx)
+
+💻 Codebase with examples: [Jupyter Notebooks *.ipynb](https://github.com/ua-datalab/Workshops/tree/main/Time_Series_Forecasting)
 
 [📹 Link to Zoom recording]() - (11-07-2023)
 
