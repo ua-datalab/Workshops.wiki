@@ -12,7 +12,7 @@ UA DATALAB WORKSHOP SERIES, FALL 2023
 
 💻 Codebase with examples: [Jupyter Notebooks *.ipynb](https://github.com/ua-datalab/Workshops/tree/main/Time_Series_Forecasting)
 
-[📹 Link to Zoom recording]() - (11-07-2023)
+[📹 Link to Zoom recording](https://arizona.zoom.us/rec/share/JQD1XHWBSGT2T9pZ5P7J0nx6aTmeYtmYBL1bx4HzdF-JU8lGq3rrMzQBHqP6YP8t.hZiVPmXo0ciYztbs?startTime=1699386144000) - (11-07-2023)
 
 ***
 
