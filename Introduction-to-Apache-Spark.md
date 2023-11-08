@@ -4,7 +4,7 @@
 
 UA DATALAB WORKSHOP SERIES, FALL 2023
 
-📓 These notes: https://github.com/ua-datalab/Workshops/wiki/Time-Series-Analysis
+📓 These notes: https://github.com/ua-datalab/Workshops/wiki/Introduction-to-Apache-Spark
 
 
 💻 Codebase with examples: [Jupyter Notebook](https://github.com/ua-datalab/Workshops/blob/main/spark_workshop/Spark_Workshop.ipynb)
