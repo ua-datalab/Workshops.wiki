@@ -9,7 +9,7 @@ UA DATALAB WORKSHOP SERIES, FALL 2023
 
 💻 Codebase with examples: [Jupyter Notebook](https://github.com/ua-datalab/Workshops/blob/main/spark_workshop/Spark_Workshop.ipynb)
 
-[📹 Link to Zoom recording]() - (11-08-2023)
+[📹 Link to Zoom recording](https://arizona.zoom.us/rec/share/6ubGFOGEAqM-ZhJxo70Z6-wCltWTXZnc_d9Wc67zl1YLF1MjKntG_jDezNGLQkiT.tGOpO-wGkn_tIlDO?startTime=1699473282000) - (11-08-2023)
 
 ***
 
