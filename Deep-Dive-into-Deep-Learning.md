@@ -2,9 +2,11 @@
 
 UA DATALAB WORKSHOP SERIES, FALL 2023
 
-📓 These notes: 
+📓 These notes: https://github.com/ua-datalab/Workshops/wiki/Deep-Dive-into-Deep-Learning
 
-💻 Codebase with examples: 
+[Slides]() 
+
+💻 Codebase with example: [Jupyter Notebook]()
 
 [📹 Link to Zoom recording]() - (11-14-2023)
 
