@@ -25,13 +25,16 @@ Learning Objectives
 6. [Time Series Analysis](https://github.com/ua-datalab/Workshops/wiki/Time-Series-Analysis)
 7. [Deep Dive into Deep Learning](https://github.com/ua-datalab/Workshops/wiki/Deep-Dive-into-Deep-Learning)
 
-
 ***
 ### SQL Workshop Series
 
 1. [A SQL Masterclass Part 1&2](https://github.com/ua-datalab/Workshops/wiki/A-SQL-Masterclass)
 
 ***
+### Other  Workshops:
+1. [Introduction to Big Data with Apache Spark](https://github.com/ua-datalab/Workshops/wiki/Introduction-to-Big-Data-with-Apache-Spark)
+***
+
 ### Other resources
 
 * [Previous workshops](https://workshops-uad7.github.io/)
