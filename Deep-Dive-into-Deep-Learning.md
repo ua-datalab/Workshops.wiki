@@ -1,0 +1,22 @@
+## Deep Dive into Deep Learning: Neural Networks Demystified
+
+UA DATALAB WORKSHOP SERIES, FALL 2023
+
+📓 These notes: 
+
+💻 Codebase with examples: 
+
+[📹 Link to Zoom recording]() - (11-14-2023)
+
+***
+< img src="https://images.unsplash.com/photo-1608433223113-bb8d2ee51eb3?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=840>
+
+***
+
+***
+
+Created: 11-14-2023 (C. Lizárraga) ; Updated: 11-14-2023 (M. Paul).
+
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+[UArizona DataLab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute, University of Arizona, 2023.
