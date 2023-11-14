@@ -22,6 +22,7 @@ Insert text here...
 
 Created: 11-14-2023 (C. Lizárraga) ; Updated: 11-14-2023 (M. Paul).
 
+<img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128"> 
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 [UArizona DataLab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute, University of Arizona, 2023.
