@@ -8,7 +8,7 @@ Presentation [Slides](https://docs.google.com/presentation/d/1ncdO-2M7kIuOQGBlv4
 
 💻 Codebase with example: [https://github.com/ua-datalab/Workshops/tree/main/Deep_Dive_Into_Deep_Learning](https://github.com/ua-datalab/Workshops/tree/main/Deep_Dive_Into_Deep_Learning)
 
-[📹 Link to Zoom recording TBD]() - (11-14-2023)
+[📹 Link to Zoom recording: TBD] - (11-14-2023)
 
 ***
 
