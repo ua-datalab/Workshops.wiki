@@ -4,7 +4,7 @@ UA DATALAB WORKSHOP SERIES, FALL 2023
 
 📓 These notes: https://github.com/ua-datalab/Workshops/wiki/Deep-Dive-into-Deep-Learning
 
-Presentation [Slides]() 
+Presentation [Slides](https://docs.google.com/presentation/d/1ncdO-2M7kIuOQGBlv4EThiI5SspQ_C0aFYuAQBXjTTE/edit?usp=sharing) 
 
 💻 Codebase with example: [https://github.com/ua-datalab/Workshops/tree/main/Deep_Dive_Into_Deep_Learning](https://github.com/ua-datalab/Workshops/tree/main/Deep_Dive_Into_Deep_Learning)
 
