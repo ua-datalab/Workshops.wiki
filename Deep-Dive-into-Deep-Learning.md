@@ -6,7 +6,7 @@ UA DATALAB WORKSHOP SERIES, FALL 2023
 
 Presentation [Slides]() 
 
-💻 Codebase with example: [Jupyter Notebook]()
+💻 Codebase with example: [https://github.com/ua-datalab/Workshops/tree/main/Deep_Dive_Into_Deep_Learning](https://github.com/ua-datalab/Workshops/tree/main/Deep_Dive_Into_Deep_Learning)
 
 [📹 Link to Zoom recording]() - (11-14-2023)
 
