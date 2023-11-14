@@ -9,9 +9,12 @@ UA DATALAB WORKSHOP SERIES, FALL 2023
 [📹 Link to Zoom recording]() - (11-14-2023)
 
 ***
-< img src="https://images.unsplash.com/photo-1608433223113-bb8d2ee51eb3?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=840>
+
+<img src="https://images.unsplash.com/photo-1608433223113-bb8d2ee51eb3?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" height=480>
 
 ***
+
+Insert text here...
 
 ***
 
