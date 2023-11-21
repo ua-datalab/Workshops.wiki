@@ -24,6 +24,7 @@ Learning Objectives
 5. [Natural Language Processing: Text Mining and Sentiment Analysis](https://github.com/ua-datalab/Workshops/wiki/Natural-Language-Processing:-Text-Mining-and-Sentiment-Analysis)
 6. [Time Series Analysis](https://github.com/ua-datalab/Workshops/wiki/Time-Series-Analysis)
 7. [Deep Dive into Deep Learning](https://github.com/ua-datalab/Workshops/wiki/Deep-Dive-into-Deep-Learning)
+8. [Computer Vision: Image Analysis](https://github.com/ua-datalab/Workshops/wiki/Computer-Vision:-Image-Analysis)
 
 ***
 ### SQL Workshop Series
