@@ -32,9 +32,9 @@ In the realm of Computer Vision, an array of challenges persists, transcending b
 
 ## A Classical Approach to Computer Vision
 
-One of the most popular libraries of classical CV is [OpenCV](https://opencv.org/). OpenCV works alongside [NumPy](https://numpy.org/), used to quantify the image files and apply changes. Initially developed by Intel, OpenCV had first been given the [open-source BSD Licence](https://github.com/opencv/opencv/blob/4.4.0/LICENSE) (versions <=4.4.0), then the [Apache Licence](https://github.com/opencv/opencv/blob/master/LICENSE) (versions >=4.5.0) allowing the software to maintain an Open status and be open source.
+One of the most popular libraries of classical CV is [OpenCV](https://opencv.org/). OpenCV works alongside [NumPy](https://numpy.org/), used to quantify the image files and apply changes. Initially developed by Intel, OpenCV had first been given the [open-source BSD License](https://github.com/opencv/opencv/blob/4.4.0/LICENSE) (versions <=4.4.0), then the [Apache License](https://github.com/opencv/opencv/blob/master/LICENSE) (versions >=4.5.0) allowing the software to maintain an Open status and be open source.
 
-OpenCV focuses on the manipulation and image processing prior to extracting information. As a library, OpenCv is extensively used today in well established pipelines of object detection, as it helps with preparing and modifying images for more modern methods of CV such as CNN. Among other functions, OpenCV can be used for [image filtering](https://docs.opencv.org/4.x/d4/d86/group__imgproc__filter.html), transformations ([geometric](https://docs.opencv.org/4.x/da/d54/group__imgproc__transform.html), [miscellaneous](https://docs.opencv.org/4.x/d7/d1b/group__imgproc__misc.html)), [motion analysis and object tracking](https://docs.opencv.org/4.x/d7/df3/group__imgproc__motion.html), [image segmentation](https://docs.opencv.org/4.x/d3/d47/group__imgproc__segmentation.html), and [feature](https://docs.opencv.org/4.x/dd/d1a/group__imgproc__feature.html) and [object](https://docs.opencv.org/4.x/df/dfb/group__imgproc__object.html) detection. 
+OpenCV focuses on the manipulation and image processing prior to extracting information. As a library, OpenCV is extensively used today in well established pipelines of object detection, as it helps with preparing and modifying images for more modern methods of CV such as CNN. Among other functions, OpenCV can be used for [image filtering](https://docs.opencv.org/4.x/d4/d86/group__imgproc__filter.html), transformations ([geometric](https://docs.opencv.org/4.x/da/d54/group__imgproc__transform.html), [miscellaneous](https://docs.opencv.org/4.x/d7/d1b/group__imgproc__misc.html)), [motion analysis and object tracking](https://docs.opencv.org/4.x/d7/df3/group__imgproc__motion.html), [image segmentation](https://docs.opencv.org/4.x/d3/d47/group__imgproc__segmentation.html), and [feature](https://docs.opencv.org/4.x/dd/d1a/group__imgproc__feature.html) and [object](https://docs.opencv.org/4.x/df/dfb/group__imgproc__object.html) detection. 
 
 In the example Jupyter Notebook, we use OpenCV to count and detect objects (i.e. apples) in an image. To achieve this, OpenCV is used in such a manner where the edges of an object are detected first and then the object is counted. This process involves the following steps:
 
@@ -49,7 +49,7 @@ In the example Jupyter Notebook, we use OpenCV to count and detect objects (i.e.
     
     ![contour](https://docs.opencv.org/4.x/approx.jpg)
 
-## Implementing Convolutional Neural Networks (CNN) to CV
+## Implementing Convolutional Neural Networks (CNN) in CV
 
 CNNs are widely used in computer vision tasks like image classification, object detection, and segmentation. Revisiting CNN:
 
@@ -85,7 +85,7 @@ An additional layer, Rectified Linear Unit (ReLU) replaces negative pixes with z
 
 #### The Pooling Layer
 
-The Pooling Layer is often also called the downsampling layer, as it reduces the spatial size of the image. This helps with retaining important features and lowering the complexity of the image. Pooling can help with preventing overfitting by "summarizing a region" and overall computational efficiencty by reducing the computational requirements.
+The Pooling Layer is often also called the downsampling layer, as it reduces the spatial size of the image. This helps with retaining important features and lowering the complexity of the image. Pooling can help with preventing overfitting by "summarizing a region" and overall computational efficiency by reducing the computational requirements.
 
 #### Flattening and Fully Connected Layers
 
@@ -109,7 +109,8 @@ The **Flattening layer** converts the 2D feature maps into a 1D vector. This tra
 
 - **CNN**:
     - [What are Convolutional Neural Networks?](https://www.youtube.com/watch?v=QzY57FaENXg) An accessible and simple explananation of CNN
-    - [How convolutional neural networks work, in depth](https://www.youtube.com/watch?v=JB8T_zN7ZC0) A more advanced video explanining CNN
+    - [How convolutional neural networks work, in depth](https://www.youtube.com/watch?v=JB8T_zN7ZC0) A more advanced video explaining CNN
     - [But what is convolution?](https://www.youtube.com/watch?v=KuXjwB4LzSA) Popular science and math YouTuber 3Blue1Brown covering the topic of convolution
+    - [Stanford's excellent Deep Learning for Computer Vision course](http://cs231n.stanford.edu/)
 
 [Paperswithcode offers an excellent section on real life applications of CV.](https://paperswithcode.com/methods/area/computer-vision)
