@@ -1,5 +1,11 @@
 # Computer Vision: Image Analysis
 
+UA DATALAB WORKSHOP SERIES, FALL 2023
+
+These notes: https://github.com/ua-datalab/Workshops/wiki/Computer-Vision:-Image-Analysis
+
+Codebase examples: https://github.com/ua-datalab/Workshops/blob/main/Computer_Vision_Image_Analysis/computer_vision_image_analysis.ipynb
+
 ## Why Computer Vision (CV)?
 
 In today's technological landscape, the implementation of Computer Vision (CV) stands as a transformative force, wielding a myriad of possibilities and advancements across diverse domains. Its applicability spans a wide spectrum, from [bolstering medical diagnostics by swiftly analyzing MRI scans](https://www.nature.com/articles/d41586-023-03482-9) to [fortifying autonomous vehicles with the vision to navigate complex terrains](https://www.nytimes.com/2023/08/21/technology/waymo-driverless-cars-san-francisco.html). 
