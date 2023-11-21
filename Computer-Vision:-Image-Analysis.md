@@ -4,9 +4,11 @@ UA DATALAB WORKSHOP SERIES, FALL 2023
 
 📓 These notes: https://github.com/ua-datalab/Workshops/wiki/Computer-Vision:-Image-Analysis
 
-📘 Presentation pdf: https://github.com/ua-datalab/Workshops/blob/main/Computer_Vision_Image_Analysis/Computer_Vision_Image_Analysis.pdf
+Presentation pdf: https://github.com/ua-datalab/Workshops/blob/main/Computer_Vision_Image_Analysis/Computer_Vision_Image_Analysis.pdf
 
 💻 Codebase examples: https://github.com/ua-datalab/Workshops/blob/main/Computer_Vision_Image_Analysis/computer_vision_image_analysis.ipynb
+
+📺 Video recording: 
 
 ## Why Computer Vision (CV)?
 
