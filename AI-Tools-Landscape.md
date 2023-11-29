@@ -1,10 +1,12 @@
 
-<img src="[images/Leonardo_Diffusion_XL_generated_0.jpeg](https://github.com/ua-datalab/Workshops/blob/main/images/Leonardo_Diffusion_XL_generated_0.jpeg)" height=400>
+<img src="https://github.com/ua-datalab/Workshops/blob/main/images/Leonardo_Diffusion_XL_generated_0.jpeg" height=400>
+
+(Image credit: Leonardo.ai)
 
 ***
 UA DATALAB WORKSHOP SERIES, FALL 2023
 
-📓 Notes: https://github.com/ua-data7/LearningResources/wiki/AI-Tools-Landscape
+📓 Resources: [https://github.com/ua-data7/LearningResources/wiki/AI-Tools-Landscape](https://github.com/ua-data7/LearningResources/wiki/AI-Tools-Landscape)
 
 [📹 Link to Zoom recording](https://arizona.zoom.us/rec/share/40k6eOtLV8HXd7thEYlFeifgQEeFtKJjHqYTGiGzmG8gCyndqqzY6dnGkWQHt7eq.DdeREL8Dj_-2ydv5?startTime=1701200411000) 11-28-2023.
 
