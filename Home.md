@@ -27,19 +27,18 @@ Learning Objectives
 8. [Computer Vision: Image Analysis](https://github.com/ua-datalab/Workshops/wiki/Computer-Vision:-Image-Analysis)
 
 ***
-### SQL Workshop Series
+### Additional Workshops Series
 
 1. [A SQL Masterclass Part 1&2](https://github.com/ua-datalab/Workshops/wiki/A-SQL-Masterclass)
-
-***
-### Other  Workshops:
 1. [Introduction to Big Data with Apache Spark](https://github.com/ua-datalab/Workshops/wiki/Introduction-to-Big-Data-with-Apache-Spark)
+1. [How to build data apps using Streamlit]()
+
 ***
 
 ### Other resources
 
 * [Previous workshops](https://workshops-uad7.github.io/)
-* [Data Science Learning Resources wiki](https://github.com/ua-data7/LearningResources/wiki#welcome-to-the-data-science-learning-resources-wiki)
+* [Data Science Learning Resources wiki](https://github.com/ua-data7/LearningResources/wiki)
 
 ***
 
