@@ -1,0 +1,11 @@
+
+***
+
+UA DATALAB WORKSHOP SERIES, FALL 2023
+
+📓 These notes: https://github.com/ua-datalab/Workshops/blob/main/Streamlit
+
+
+💻 Codebase with examples: [Jupyter Notebook](https://github.com/ua-datalab/Workshops/blob/main/Streamlit/StreamlitTutorial.ipynb)
+
+[📹 Link to Zoom recording]() - (12-04-2023)
