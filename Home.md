@@ -31,7 +31,7 @@ Learning Objectives
 
 1. [A SQL Masterclass Part 1&2](https://github.com/ua-datalab/Workshops/wiki/A-SQL-Masterclass)
 1. [Introduction to Big Data with Apache Spark](https://github.com/ua-datalab/Workshops/wiki/Introduction-to-Big-Data-with-Apache-Spark)
-1. [How to build data apps using Streamlit]()
+1. [How to build data apps using Streamlit](https://github.com/ua-datalab/Workshops/wiki/How-to-build-data-apps-using-Streamlit)
 
 ***
 
