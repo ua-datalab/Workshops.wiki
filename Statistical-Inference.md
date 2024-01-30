@@ -2,13 +2,11 @@
 ## Statistical Inference: The Backbone of Data Science
 
 ***
-UA DATALAB WORKSHOP SERIES, FALL 2023
+UA DATALAB WORKSHOP SERIES
 
 📓 These notes: https://github.com/ua-datalab/Workshops/wiki/Statistical-Inference/
 
 💻 Codebase with examples: [Statistical_Inference.ipynb](https://github.com/ua-datalab/Workshops/blob/main/Statistical_Inference/Statistical_Inference.ipynb)
-
-[📹 Link to Zoom recording](https://arizona.zoom.us/rec/share/-3hPUfIlDHmm-TvZk2oxk-EYrafTu5zA4yqL5lP0nl8vcp1NddussAQXOMKTyjlI.943CeiYkK2GM7Y0n?startTime=1697573332000) - (10-17-2023)
 
 *** 
 
@@ -298,11 +296,11 @@ The next table summarizes the relationships between the distribution function pa
 * [Understanding Probability Distributions using Python](https://towardsdatascience.com/understanding-probability-distributions-using-python-9eca9c1d9d38) | [Jupyter Notebook](https://github.com/reza-bagheri/probability_distributions/blob/main/probability_distributions.ipynb). Reza Bagheri.
 ***
 
-Created: 10-04-2023 (C. Lizárraga); Updated: 10-16-2023 (C. Lizárraga)
+Created: 10-04-2023 (C. Lizárraga); Updated: 01-30-2024 (C. Lizárraga)
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 [UArizona DataLab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
-University of Arizona, 2023.
+University of Arizona, 2024.
 
 [<img src="https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg" width="256">](https://datascience.arizona.edu)
