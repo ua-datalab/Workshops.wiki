@@ -273,7 +273,7 @@ The binomial random variable represents the number of successes(r) in n successi
 
 ## Probability Distribution Functions Summary
 
-Every probability distribution can be described in an alternate way using a [Moment-generating function](https://en.wikipedia.org/wiki/Moment-generating_function. This function is an infinite series,  each term of this is called a [moment](https://en.wikipedia.org/wiki/Moment_(mathematics)). 
+Every probability distribution can be described in an alternate way using a [Moment-generating function](https://en.wikipedia.org/wiki/Moment-generating_function). This function is an infinite series,  each term of this is called a [moment](https://en.wikipedia.org/wiki/Moment_(mathematics)). 
 
 The first moment is the [expected moment](https://en.wikipedia.org/wiki/Expected_value) (a.k.a. [arithmetic mean](https://en.wikipedia.org/wiki/Arithmetic_mean)), the [second central moment](https://en.wikipedia.org/wiki/Central_moment) is the [variance](https://en.wikipedia.org/wiki/Variance), the [third standardized moment](https://en.wikipedia.org/wiki/Standardized_moment) is the [skewness](https://en.wikipedia.org/wiki/Skewness), the fourth moment is the [kurtosis](https://en.wikipedia.org/wiki/Kurtosis#), and so on...  
 
