@@ -122,7 +122,7 @@ When working with statistics within Python, several essential packages are commo
 
 * [Scipy.stats](https://docs.scipy.org/doc/scipy/reference/stats.html). This module contains a large number of probability distributions, summary and frequency statistics, correlation functions and statistical tests, masked statistics, kernel density estimation, quasi-Monte Carlo functionality, and more.
 * [Pandas](https://pandas.pydata.org/): tabular data, time series functionality, interfaces to other statistical languages.
-* [Pingouin](https://pingouin-stats.org/build/html/index.html)
+* [Pingouin](https://pingouin-stats.org/build/html/index.html): open-source statistical based mostly on Pandas and NumPy.
 * [statsmodels](https://www.statsmodels.org/stable/index.html): regression, linear models, time series analysis, extensions to topics also covered by scipy.stats.
 * [PyMC](https://docs.pymc.io/): Bayesian statistical modeling, probabilistic machine learning.
 * [Seaborn](https://seaborn.pydata.org/): statistical data visualization.
