@@ -234,7 +234,7 @@ $$
 
 $k$ is the number of occurrences ($k = 0,1,2,3, \ldots)$ and $\lambda$ is the mean.
 
-The Poisson distribution models the number of times a radioactive atom decays in a given period of time, or the number of cars that pass a given point in a given period of time.
+The Poisson distribution models the number of times a radioactive atom decays in a given period, or the number of cars that pass a given point in a given time.
 If an average of 10 cars pass per minute at an intersection, the Poisson distribution can estimate the probability that 15 cars pass in the next minute. Similarly, in sports such as hockey or soccer, where goals are infrequent, the distribution can be used to model the number of goals scored by each team ([See more examples](https://www.statology.org/poisson-distribution-real-life-examples/)).
 
 #### [Binomial distribution](https://en.wikipedia.org/wiki/Binomial_distribution)
