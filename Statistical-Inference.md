@@ -265,8 +265,9 @@ $$
 
 The binomial random variable represents the number of successes(r) in n successive independent trials of a Bernoulli experiment ([See more examples](https://www.statology.org/binomial-distribution-real-life-examples/)).
 
+***
 
-[**See Jupyter Notebook Example**](https://github.com/ua-datalab/Workshops/blob/main/Statistical_Inference/Statistical_Inference.ipynb)
+:notebook: [**See Jupyter Notebook Example**](https://github.com/ua-datalab/Workshops/blob/main/Statistical_Inference/Statistical_Inference.ipynb)
 
 
 ***
