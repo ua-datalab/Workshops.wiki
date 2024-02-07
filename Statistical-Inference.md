@@ -278,8 +278,6 @@ Every probability distribution can be described in an alternate way using a [Mom
 
 The first moment is the [expected moment](https://en.wikipedia.org/wiki/Expected_value) (a.k.a. [arithmetic mean](https://en.wikipedia.org/wiki/Arithmetic_mean)), the [second central moment](https://en.wikipedia.org/wiki/Central_moment) is the [variance](https://en.wikipedia.org/wiki/Variance), the [third standardized moment](https://en.wikipedia.org/wiki/Standardized_moment) is the [skewness](https://en.wikipedia.org/wiki/Skewness), the fourth moment is the [kurtosis](https://en.wikipedia.org/wiki/Kurtosis#), and so on...  
 
-The next table summarizes the relationships between the distribution function parameters and their first four moments.
-
 ```
 
 import numpy as np
@@ -305,6 +303,8 @@ M4 = ss.kurtosis(x)
 
 ```
 
+The next table summarizes the relationships between the distribution function parameters and their first four moments.
+
 | Distribution | [mean](https://en.wikipedia.org/wiki/Arithmetic_mean): M1 | [variance](https://en.wikipedia.org/wiki/Variance): M2 | [skewness](https://en.wikipedia.org/wiki/Skewness): M3 | [Excess kurtosis](https://en.wikipedia.org/wiki/Kurtosis#Excess_kurtosis): M4 |
 | :--:  | :--: |   :--: |  :--: |  :--: | 
 | Normal | $\mu$ | $\sigma^2$ | 0 | 0 |
@@ -324,7 +324,7 @@ M4 = ss.kurtosis(x)
 
 ***
 
-Created: 10-04-2023 (C. Lizárraga); Updated: 01-30-2024 (C. Lizárraga)
+Created: 10-04-2023 (C. Lizárraga); Updated: 02-06-2024 (C. Lizárraga)
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
