@@ -280,7 +280,32 @@ The first moment is the [expected moment](https://en.wikipedia.org/wiki/Expected
 
 The next table summarizes the relationships between the distribution function parameters and their first four moments.
 
-| Distribution | [mean](https://en.wikipedia.org/wiki/Arithmetic_mean) | [variance](https://en.wikipedia.org/wiki/Variance) | [skewness](https://en.wikipedia.org/wiki/Skewness) | [Excess kurtosis](https://en.wikipedia.org/wiki/Kurtosis#Excess_kurtosis) |
+```
+
+import numpy as np
+import scipy.stats as ss
+
+### Specify Data
+n  = 10000
+m1 = 0
+m2 = 1
+# m3 = 
+# m4 = 
+
+### Generate synthetic data (Normal distribution) 
+
+x = np.random.normal(m1, m2, n)
+
+# Compute the first four moments
+
+M1 = np.mean(x)
+M2 = np.var(x)
+M3 = ss.skew(x)
+M4 = ss.kurtosis(x)
+
+```
+
+| Distribution | [mean](https://en.wikipedia.org/wiki/Arithmetic_mean): M1 | [variance](https://en.wikipedia.org/wiki/Variance): M2 | [skewness](https://en.wikipedia.org/wiki/Skewness): M3 | [Excess kurtosis](https://en.wikipedia.org/wiki/Kurtosis#Excess_kurtosis): M4 |
 | :--:  | :--: |   :--: |  :--: |  :--: | 
 | Normal | $\mu$ | $\sigma^2$ | 0 | 0 |
 | Exponential | $1/\lambda$ | $1/\lambda^2$ | 2 | 6 |
