@@ -26,9 +26,9 @@ Tukey suggested computing the five-number summary of numerical data: the two ext
 
 Turkey also gives a criterion for defining outlier data. If _Q<sub>1_, and _Q<sub>3_ are the first and third quartile positions, the interquartile range _IQR = Q<sub>3</sub> - Q<sub>1</sub>_, then an outlier value will fall below  _Q<sub>1</sub> - 1.5 IQR_ or above _Q<sub>3</sub> + 1.5 IQR_.
 
-![Tuckey Outlier Criteria](https://phhp-faculty-cantrell.sites.medinfo.ufl.edu/files/2012/07/images-mod1-spread10.gif)
+<img src="https://miro.medium.com/v2/resize:fit:1400/1*U-rRNlThLDzdpYqnI0RA1w.png" width=640>
 
-(Image credit: [UF Biostatistics Open Learning Textbook, CC](https://bolt.mph.ufl.edu/6050-6052/unit-1/one-quantitative-variable-introduction/understanding-outliers/))
+(Image credit: A. Tayyip Saka, Towards Data Science, Medium.)
 
 ***
 
