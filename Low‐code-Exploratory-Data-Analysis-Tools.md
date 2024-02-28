@@ -21,7 +21,7 @@ There is a significant number of these types of tools, that we will review:
 
 ***
 
-[**Please see Jupyter Notebook with examples**](https://github.com/clizarraga-UAD7/Notebooks/blob/main/IntroLowCodeEDA.ipynb)
+[**Please see Jupyter Notebook with examples**](https://github.com/ua-datalab/Workshops/blob/main/Low%E2%80%90code_Exploratory_Data_Analysis_Tools/IntroLowCodeEDA.ipynb)
 
 ***
 
