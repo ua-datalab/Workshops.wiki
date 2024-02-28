@@ -279,8 +279,8 @@ The `seaborn.objects` are composed of classes, being  [Plot](https://seaborn.pyd
 
 ### Jupyter Notebook Examples
 
-* [Exploratory Data Analysis with Seaborn & Seaborn.objects](https://github.com/clizarraga-UAD7/Notebooks/blob/main/ExploratoryDataAnalysis-Seaborn.ipynb)
-* [Exploratory Data Analysis Jupyter Notebook (Pandas/Seaborn)](https://github.com/clizarraga-UAD7/Notebooks/blob/main/ExploratoryDataAnalysisExample.ipynb). 
+* [Exploratory Data Analysis with Seaborn & Seaborn.objects](https://github.com/ua-datalab/Workshops/blob/main/Exploratory_Data_Analysis/ExploratoryDataAnalysis_Seaborn.ipynb)
+* [Exploratory Data Analysis Jupyter Notebook (Pandas/Seaborn)](https://github.com/ua-datalab/Workshops/blob/main/Exploratory_Data_Analysis/ExploratoryDataAnalysisExample.ipynb). 
 
 *** 
 
