@@ -21,7 +21,7 @@ Among all visualization libraries for Python, we enlist some of the most popular
 * [**Matplotlib**](https://matplotlib.org/stable/index.html). Matplotlib is a comprehensive library for creating static, animated, and interactive visualizations in Python.
 * [**Plotly**](https://plotly.com/python/). Plotly's Python graphing library makes interactive, publication-quality graphs.
 * [**Plotnine**](https://plotnine.readthedocs.io/en/stable/index.html). plotnine is an implementation of a grammar of graphics in Python, it is based on [ggplot2](https://ggplot2.tidyverse.org) used in R programming language.
-* [**Seaborn**](https://seaborn.pydata.org). Seaborn is a Python data visualization library based on Matplotlib. It provides a high-level interface for drawing attractive and informative statistical graphics.
+* [**Seaborn**](https://seaborn.pydata.org). Seaborn is a Python data visualization library based on Matplotlib. It provides a high-level interface for drawing attractive and informative statistical graphics. `RECOMMENDED`
 
 ***
 
@@ -114,7 +114,7 @@ Some basic Matplotlib Pyplot functions:
 
 ***
 
-### Seaborn
+### Seaborn (`RECOMMENDED`)
 
 The [Seaborn Library](https://seaborn.pydata.org/examples/index.html) is based on the general visualization library [Matplotlib](https://matplotlib.org/stable/gallery/index). Seaborn makes visualization of a dataset statistical properties more easier to use.
 
