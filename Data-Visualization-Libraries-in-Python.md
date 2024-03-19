@@ -114,9 +114,9 @@ Some basic Matplotlib Pyplot functions:
 
 ***
 
-### Seaborn (`RECOMMENDED`)
+### Seaborn 
 
-The [Seaborn Library](https://seaborn.pydata.org/examples/index.html) is based on the general visualization library [Matplotlib](https://matplotlib.org/stable/gallery/index). Seaborn makes visualization of a dataset statistical properties more easier to use.
+The [Seaborn Library](https://seaborn.pydata.org/examples/index.html) is based on the general visualization library [Matplotlib](https://matplotlib.org/stable/gallery/index). Seaborn makes visualization of a dataset statistical properties more easier to use. `RECOMMENDED`
 
 Useful resources:
 
