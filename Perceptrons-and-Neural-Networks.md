@@ -38,7 +38,7 @@ And the Heaviside function predicts that this point will have a positive class l
 $`H(2) = 1`$
 
 ## Perceptron algorithm
-Add later?
+![](https://github.com/ua-datalab/Workshops/blob/main/images/perceptron_algorithm.png)
 
 ## Linear separability and the XOR problem
 Notice that in the classification example, all of the positive/1 class training points fall on one side of the hyperplane, and all of the negative/0 class training points fall on the other. This means the dataset is linearly separable, that is there exists some $\vec{w}$ such that for all $(\vec{x}, y)$ pairs, $H(\vec{w}^Tx) = y$. In fact, the perceptron algorithm only converges if the data is linearly separable.
