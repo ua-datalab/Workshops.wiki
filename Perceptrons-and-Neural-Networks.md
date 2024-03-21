@@ -20,7 +20,11 @@ $$y = \vec{w}^T\vec{x} + b$$
 
 Once we have calculated y, we use the [Heaviside function](https://en.wikipedia.org/wiki/Heaviside_step_function) as a threshold to calculate the class, either 0 or 1. Insufficiently large values of y do not cause a positive class prediction. Note that any other binary classification problem can be mapped to this output, and that this is also equivalent to the decision to use the sign function here, which would map y to -1 or 1.
 
-A geometric interpretation of the problem in two dimensions:
+More formally, the weights and biases together form a hyperplane. Consider this geometric interpretation and example in two dimensions.
+
+![](https://github.com/ua-datalab/Workshops/blob/main/images/perceptron-hyperplane.JPG)
+
+$$\vec{w}^T = \begin{bmatrix} 1 \\ 1 \end{bmatrix}$$ 
 
 ## Linear separability and the XOR Problem
 More formally, the weights and biases form a hyperplane. Then, predictions can be made based on the sign of the inner product and the weights. All positives fall on one side of the hyperplane, all negatives fall on the other side of the hyperplane.
