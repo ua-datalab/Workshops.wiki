@@ -54,7 +54,7 @@ It is possible to structure multiple perceptrons together to obtain a NAND gate,
 Another problem is that it is not clear what we are learning from the weights. Small changes in the weights either has no effect at all on the output, or completely flips the output from one class to another.
 
 # Neural Networks
-Increased flexibility. We can do classification, regression, dimensionality reduction, function approximation, and many more. Fundamental building block.
+Increased flexibility. We can do classification, regression, dimensionality reduction, function approximation, and many more. Fundamental building block. It's known that multilayer feedforward networks are universal approximators.
 
 Below is an example of a fully connected neural network with two hidden layers. It is called fully connected because each neuron in the hidden layer receives as input all of the outputs of the previous layer.
 
