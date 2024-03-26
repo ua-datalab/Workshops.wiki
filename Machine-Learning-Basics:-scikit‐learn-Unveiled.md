@@ -3,7 +3,11 @@ UA DATALAB WORKSHOP SERIES
 
 📓 These notes: https://github.com/ua-datalab/Workshops/wiki/Machine-Learning-Basics-Scikit-learn-Unveiled/
 
-💻 Codebase with examples: [ML Classification with scikit-learn](https://github.com/ua-datalab/Workshops/blob/main/Machine_Learning_Basics_Scikit_learn_Unveiled/ML_Classification.ipynb)
+💻 Codebase with examples:
+
+[Intro to Classification with scikit-learn](https://github.com/ua-datalab/Workshops/blob/main/Machine_Learning_Basics_Scikit_learn_Unveiled/Intro_Classification.ipynb)
+
+[Intro to Unsupervised Learning](https://github.com/ua-datalab/Workshops/blob/main/Machine_Learning_Basics_Scikit_learn_Unveiled/Intro_UnsupervisedLearning.ipynb)
 
 [📹 Link to Zoom recording](https://arizona.zoom.us/rec/share/0tgbnzZ0KTcVAAlXVfoC8_6R_s46NFKZhfj-B0J9IZ9CzYuIldUi-2Jy-tyCeokz.7o2COrWoKayYv5Nk?startTime=1698178193000)
 
