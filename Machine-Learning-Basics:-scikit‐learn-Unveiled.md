@@ -1,5 +1,5 @@
 ***
-UA DATALAB WORKSHOP SERIES, FALL 2023
+UA DATALAB WORKSHOP SERIES
 
 📓 These notes: https://github.com/ua-datalab/Workshops/wiki/Machine-Learning-Basics-Scikit-learn-Unveiled/
 
