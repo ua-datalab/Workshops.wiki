@@ -3,7 +3,7 @@ UA DATALAB WORKSHOP SERIES, FALL 2023
 
 📓 These notes: https://github.com/ua-datalab/Workshops/wiki/Machine-Learning-Basics-Scikit-learn-Unveiled/
 
-💻 Codebase with examples: [Machine_Learning_Basics_Scikit-learn_Unveiled.ipynb](https://github.com/ua-datalab/Workshops/blob/main/Machine_Learning_Basics_Scikit_learn_Unveiled/Machine_Learning_Basics_Scikit_learn_Unveiled.ipynb)
+💻 Codebase with examples: [ML Classification with scikit-learn](https://github.com/ua-datalab/Workshops/blob/main/Machine_Learning_Basics_Scikit_learn_Unveiled/ML_Classification.ipynb)
 
 [📹 Link to Zoom recording](https://arizona.zoom.us/rec/share/0tgbnzZ0KTcVAAlXVfoC8_6R_s46NFKZhfj-B0J9IZ9CzYuIldUi-2Jy-tyCeokz.7o2COrWoKayYv5Nk?startTime=1698178193000)
 
