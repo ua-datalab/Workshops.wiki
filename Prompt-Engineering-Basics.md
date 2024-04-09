@@ -4,7 +4,7 @@
 
 (Image credit: [Google DeepMind](https://unsplash.com/photos/Uln4sEaUwGE), Unsplash)
 
-## Link to GPT101 Workshop materials: https://ua-data7.github.io/introllms/
+### Link to GPT101 Workshop materials: https://ua-data7.github.io/introllms/
 
 ## [What is Prompt Engineering?](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Prompt-Engineering-Basics#what-is-prompt-engineering)
 
