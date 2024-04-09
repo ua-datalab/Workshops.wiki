@@ -18,21 +18,26 @@ Learning Objectives
 
 ### Workshops in this series
 
-1. [Introduction to Python for Data Science](https://github.com/ua-datalab/Workshops/wiki/Introduction-to-Python-for-Data-Science)
-2. [Data Wrangling 101: Pandas in Action](https://github.com/ua-datalab/Workshops/wiki/Data%20Wrangling%20101:%20Pandas%20in%20Action)
-3. [Statistical Inference: The Backbone of Data Science](https://github.com/ua-datalab/Workshops/wiki/Statistical-Inference)
-4. [Machine Learning Basics: Scikit-learn Unveiled](https://github.com/ua-datalab/Workshops/wiki/Machine-Learning-Basics:-scikit%E2%80%90learn-Unveiled)
-5. [Natural Language Processing: Text Mining and Sentiment Analysis](https://github.com/ua-datalab/Workshops/wiki/Natural-Language-Processing:-Text-Mining-and-Sentiment-Analysis)
-6. [Time Series Analysis](https://github.com/ua-datalab/Workshops/wiki/Time-Series-Analysis)
-7. [Deep Dive into Deep Learning](https://github.com/ua-datalab/Workshops/wiki/Deep-Dive-into-Deep-Learning)
-8. [Computer Vision: Image Analysis](https://github.com/ua-datalab/Workshops/wiki/Computer-Vision:-Image-Analysis)
-
+1.  [Introduction to Jupyter Notebooks](https://github.com/ua-datalab/Workshops/tree/main/Jupyter_Notebooks) | 
+2. [Data Wrangling 101: Pandas in Action](https://github.com/ua-datalab/Workshops/tree/main/Data_Wrangling_101_Pandas_in_Action) | 
+3. [A Probability & Statistics refresher](https://github.com/ua-datalab/Workshops/tree/main/Statistical_Inference) |
+4. [A Probability & Statistics refresher](https://github.com/ua-datalab/Workshops/tree/main/Statistical_Inference) | 
+5.  [Data Visualization Libraries: Matplotlib](https://github.com/ua-datalab/Workshops/tree/main/Data_Visualization_Libraries_in_Python) | 
+6. [Data Visualization Libraries: Seaborn](https://github.com/ua-datalab/Workshops/tree/main/Data_Visualization_Libraries_in_Python) | 
+7. [Exploratory Data Analysis](https://github.com/ua-datalab/Workshops/tree/main/Exploratory_Data_Analysis) | 
+8.   [Time Series Analysis](https://github.com/ua-datalab/Workshops/tree/main/Time_Series_Forecasting) | 
+9.  [Time Series Forecasting](https://github.com/ua-datalab/Workshops/tree/main/Time_Series_Forecasting) | 
+10. [Machine Learning with Scikit-Learn](https://github.com/ua-datalab/Workshops/tree/main/Machine_Learning_Basics_Scikit_learn_Unveiled) | 
+11. [Natural Language Processing](https://github.com/ua-datalab/Workshops/tree/main/Natural_Language_Processing_Text_Mining_and_Sentiment_Analysis) | 
+12.   [Deep Learning](https://github.com/ua-datalab/Workshops/tree/main/Deep_Dive_Into_Deep_Learning) | 
+13.   [Prompt Engineering](https://github.com/ua-datalab/Workshops/wiki/Prompt-Engineering-Basics) | 
+14.   [AI Tools Landscape](https://github.com/ua-datalab/Workshops/wiki/AI-Tools-Landscape) | 
 ***
 ### Additional Workshops Series
 
 1. [A SQL Masterclass Part 1&2](https://github.com/ua-datalab/Workshops/wiki/A-SQL-Masterclass)
-1. [Introduction to Big Data with Apache Spark](https://github.com/ua-datalab/Workshops/wiki/Introduction-to-Big-Data-with-Apache-Spark)
-1. [How to build data apps using Streamlit](https://github.com/ua-datalab/Workshops/wiki/How-to-build-data-apps-using-Streamlit)
+2. [Introduction to Big Data with Apache Spark](https://github.com/ua-datalab/Workshops/wiki/Introduction-to-Big-Data-with-Apache-Spark)
+3. [How to build data apps using Streamlit](https://github.com/ua-datalab/Workshops/wiki/How-to-build-data-apps-using-Streamlit)
 
 ***
 
