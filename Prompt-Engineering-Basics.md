@@ -4,6 +4,8 @@
 
 (Image credit: [Google DeepMind](https://unsplash.com/photos/Uln4sEaUwGE), Unsplash)
 
+## Link to GPT101 Workshop materials: https://ua-data7.github.io/introllms/
+
 ## [What is Prompt Engineering?](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Prompt-Engineering-Basics#what-is-prompt-engineering)
 
 [Prompt engineering](https://en.wikipedia.org/wiki/Prompt_engineering) is the process of designing effective prompts to obtain desired responses from [large language models (LLMs)](https://en.wikipedia.org/wiki/Large_language_model). LLMs are [statistical models](https://en.wikipedia.org/wiki/Statistical_model) trained on massive [datasets](https://en.wikipedia.org/wiki/Data_set) of [text](https://en.wikipedia.org/wiki/Text_corpus) and [code](https://en.wikipedia.org/wiki/Computer_program).
