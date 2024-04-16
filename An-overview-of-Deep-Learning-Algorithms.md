@@ -38,7 +38,7 @@ When comparing biological neurons to artificial ones, the soma (cell body) is si
 The evolution of neural networks, a captivating journey through AI progression, introduced sophisticated models for complex problems. Here are the key milestones and their contributions:
 
 - The [perceptron model](https://en.wikipedia.org/wiki/Perceptron)
-- The multilayer perceptron (MLP)
+- The [multilayer perceptron](https://en.wikipedia.org/wiki/Multilayer_perceptron) (MLP)
 - [Convolutional neural networks](https://en.wikipedia.org/wiki/Convolutional_neural_network) (CNNs)
 - [Recurrent Neural Networks](https://en.wikipedia.org/wiki/Recurrent_neural_network)
 - [Transformers](https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture))
