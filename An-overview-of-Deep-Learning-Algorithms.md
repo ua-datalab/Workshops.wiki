@@ -40,7 +40,7 @@ The evolution of neural networks, a captivating journey through AI progression, 
 - The [perceptron model](https://en.wikipedia.org/wiki/Perceptron)
 - The multilayer perceptron (MLP)
 - [Convolutional neural networks](https://en.wikipedia.org/wiki/Convolutional_neural_network) (CNNs)
-- Sequential models
+- [Recurrent Neural Networks](https://en.wikipedia.org/wiki/Recurrent_neural_network)
 - [Transformers](https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture))
 - [Large language models](https://en.wikipedia.org/wiki/Large_language_model) (LLMs)
 
