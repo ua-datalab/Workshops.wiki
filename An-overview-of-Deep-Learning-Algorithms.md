@@ -644,7 +644,7 @@ Transformers, with their attention mechanism, revolutionized sequential data han
 
 <p><img src="https://camo.githubusercontent.com/99b95b32dcf8f08817f9a651e05295c256e7841551c49481871e27d3d35bd69d/68747470733a2f2f6d616368696e656c6561726e696e676d6173746572792e636f6d2f77702d636f6e74656e742f75706c6f6164732f323032312f30382f617474656e74696f6e5f72657365617263685f312d37363878313038322e706e67" height=600>
 
-LLMs such as GPT, BERT, and T5 stand at the forefront of neural network research, revolutionizing natural language processing and extending their use across diverse fields. Trained on extensive textual data, they generate relevant text, answer questions, summarize, translate, and create human-like content. They aid legal research, healthcare inquiries, and personalized education. Their scalability and adaptability set new AI benchmarks in understanding and generating human language, offering previously unreachable big data insights. As LLMs evolve, focus grows on ethical considerations and bias mitigation to ensure AI's positive, equitable societal impact.
+[LLMs](https://en.wikipedia.org/wiki/Large_language_model) such as [GPT](https://en.wikipedia.org/wiki/Generative_pre-trained_transformer), [BERT](https://en.wikipedia.org/wiki/BERT_(language_model)), and [T5](https://en.wikipedia.org/wiki/T5_(language_model)) stand at the forefront of neural network research, revolutionizing natural language processing and extending their use across diverse fields. Trained on extensive textual data, they generate relevant text, answer questions, summarize, translate, and create human-like content. They aid legal research, healthcare inquiries, and personalized education. Their scalability and adaptability set new AI benchmarks in understanding and generating human language, offering previously unreachable big data insights. As LLMs evolve, focus grows on [ethical considerations](https://www.sciencedirect.com/science/article/pii/S2352396423000774) and [bias](https://www.pnas.org/doi/10.1073/pnas.2313790120) mitigation to ensure AI's positive, equitable societal impact.
 
 </p>
 </details>
@@ -668,8 +668,9 @@ but currently, you will find that many applications use one of the following:
 * [Tensorflow](https://www.tensorflow.org). TensorFlow is a free and open-source software library for machine learning and artificial intelligence. It can be used across a range of tasks but has a particular focus on training and inference of deep neural networks. TensorFlow was developed by the Google Brain team for internal Google use in research and production.
 * [Keras](https://keras.io). Keras is an open-source software library that provides a Python interface for artificial neural networks. Keras acts as an interface for the TensorFlow library.
 * [Pytorch](https://pytorch.org). PyTorch is a machine learning framework based on the Torch library, used for applications such as computer vision and natural language processing, originally developed by Meta AI and now part of the Linux Foundation umbrella. It is free and open-source software released under the modified BSD license. 
+* [PyTorch Lightning](https://lightning.ai/docs/pytorch/stable/). PyTorch Lightning is an open-source [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) library that provides a high-level interface for [PyTorch](https://en.wikipedia.org/wiki/PyTorch), a popular [deep learning](https://en.wikipedia.org/wiki/Deep_learning) framework.
 * [fast.ai](https://www.fast.ai/). fast.ai is a non-profit research group focused on deep learning and artificial intelligence. It was founded in 2016 by Jeremy Howard and Rachel Thomas with the goal of democratizing deep learning.
-* [Apache MXNet](https://mxnet.apache.org/versions/1.9.1/). Apache MXNet is an open-source deep learning software framework, used to train and deploy deep neural networks. It is scalable, allowing for fast model training and supports a flexible programming model and multiple programming languages. The MXNet library is portable and can scale to multiple GPUs as well as multiple machines. It was co-developed by Carlos Guestrin at University of Washington.
+* [Apache MXNet - Retired project](https://mxnet.apache.org/versions/1.9.1/). Apache MXNet was an open-source deep learning software framework, used to train and deploy deep neural networks. It was scalable, allowing for fast model training and supports a flexible programming model and multiple programming languages. The MXNet library was portable and can scale to multiple GPUs as well as multiple machines. It was co-developed by Carlos Guestrin at University of Washington.
 * [Caffe](http://caffe.berkeleyvision.org). Caffe is a deep learning framework, originally developed at the University of California, Berkeley. It is open source, under a BSD license. It is written in C++, with a Python interface.
 * [Google JAX](https://jax.readthedocs.io/en/latest/). Google JAX is a machine learning framework for transforming numerical functions. It is described as bringing together a modified version of autograd and TensorFlow's XLA. It is designed to follow the structure and workflow of NumPy as closely as possible and works with various existing frameworks such as TensorFlow and PyTorch. 
 
@@ -677,7 +678,7 @@ but currently, you will find that many applications use one of the following:
 
 TensorFlow has become the foremost popular Deep Learning framework. It supports multiple languages for creating deep learning models. Researchers of the Google brain team have developed this with the machine intelligence organization of Google.
 
-The latest version is [Tensorflow 2.0](https://www.tensorflow.org). 
+[Tensorflow website](https://www.tensorflow.org). 
 
 You can find all the Tensorflow documentation and learning resources [in this link](https://www.tensorflow.org/resources/learn-ml). 
 
@@ -693,7 +694,7 @@ More Tensorflow resources:
 
 PyTorch is the prime software tool after tensorflow. It operates with a dynamically updated graph. It supports data parallelism and distributed learning models. PyTorch is better for small projects and prototyping. 
 
-The latest version is [Pytorch 1.13](https://pytorch.org). 
+[Pytorch website](https://pytorch.org). 
 
 You can find the Pytorch Learning Resources [in this link](https://pytorch.org/tutorials/). 
 
@@ -704,6 +705,20 @@ More Pytorch resources:
 * [Resources](https://pytorch.org/resources/)
 * [Pytorch Github Repo](https://github.com/pytorch/pytorch)
 
+### PyTorch Lightning 
+
+PyTorch Lightning lightweight and high-performance framework that organizes PyTorch code to decouple the research from the engineering, making deep learning experiments easier to read and reproduce. It is designed to create scalable deep learning models that can easily run on distributed hardware while keeping the models hardware agnostic.
+
+[PyTorch Lightning website](https://lightning.ai/pytorch-lightning) 
+
+More PyTorch Lightning resources:
+
+* [Getting started](https://lightning.ai/docs/overview/getting-started)
+* [Documentation](https://lightning.ai/docs/pytorch/stable/)
+* [Examples](https://lightning.ai/docs/examples/process-dataset)
+* [Forums](https://lightning.ai/forums/)
+* [Github Repo](https://github.com/Lightning-AI/pytorch-lightning)
+* [Ai Education Resources](https://lightning.ai/ai-education/)
 
 ### Fast.ai
 
@@ -736,7 +751,7 @@ More fast.ai resources:
 
 MXNet is another high-level library like [Keras](https://keras.io). It supports distributed computing. MXNet allows users to train networks over multiple GPU/CPU machines. 
 
-The latest version is [MXNet 1.9.1](https://mxnet.apache.org/versions/1.9.1/). 
+The latest version was [MXNet 1.9.1](https://mxnet.apache.org/versions/1.9.1/). (MXNet is now a retired project)
  
 More Apache MXNet resources:
 
@@ -829,9 +844,9 @@ Updated: 04/15/2024
 
 Carlos Lizárraga
 
+<img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
-<img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
-
-The University of Arizona. Data Science Institute, 2024.
+[UArizona Data Lab](https://datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
+University of Arizona, 2024.
 
 [<img src="https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg" width="256">](https://datascience.arizona.edu)
