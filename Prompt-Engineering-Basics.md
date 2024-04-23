@@ -1,4 +1,4 @@
-**(URL: https://tinyurl.com/BasicPromptEngineering)**
+
 
 # Prompt Engineering Basics for Educators
 
