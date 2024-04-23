@@ -188,9 +188,9 @@ Topic explanation includes:
 
 2. _Examples_: Can provide examples of how a particular concept or idea can be applied in different scenarios, offering practical illustrations.
 
-3. _Explanation of complex concepts_: If you struggle to understand a specific concept, you can ask a related question, and ChatGPT/Bard will explain it in simpler terms, breaking down complex ideas into more easily understandable language.
+3. _Explanation of complex concepts_: If you struggle to understand a specific concept, you can ask a related question, and ChatGPT/Gemini/Claude will explain it in simpler terms, breaking down complex ideas into more easily understandable language.
 
-A variety of commands makes ChatGPT/Bard a flexible tool that can contribute to your academic writing or other assignments. Basic commands include _‘define’_, _‘compare’_, _‘describe’_, _‘calculate’_, and _‘summarize’_ ─ you can try to type in your detailed request and then iterate adjusting your commands based on the answer the chatbot provides.
+A variety of commands makes ChatGPT/Gemini/Claude a flexible tool that can contribute to your academic writing or other assignments. Basic commands include _‘define’_, _‘compare’_, _‘describe’_, _‘calculate’_, and _‘summarize’_ ─ you can try to type in your detailed request and then iterate adjusting your commands based on the answer the chatbot provides.
 
 ***
 
@@ -205,7 +205,7 @@ and examples show how it can augment teaching and learning.
 | :-- | :-- | :-- |
 | **Possibility engine** | AI can suggest alternative ways to express an idea | Students can write queries in ChatGPT/Gemini/Claude and use the "Regenerate" response function to explore alternative responses. |
 | **Socratic opponent** | AI can act as an opponent to develop and argument | Students can enter prompts into ChatGPT/Gemini/Claude, using the  structure of a conversation or debate. Teachers can ask their students  to use ChatGPT/Gemini/Claude to prepare for discussions. |
-| **Collaboration coach** | AI helps groups to research and solve problems together | When completing tasks and assignments, students can use ChatGPT/Bard to find information while working in groups. | 
+| **Collaboration coach** | AI helps groups to research and solve problems together | When completing tasks and assignments, students can use ChatGPT/Gemini/Claude to find information while working in groups. | 
 | **Guide on the side** | AI acts as a guide to navigate physical and conceptual spaces | Teachers use ChatGPT/Gemini/Claude to generate content for their  classes or courses, such as discussion questions, and to seek advice on  how to support students in learning specific concepts. |
 | **Personal tutor** | AI tutors each student and gives immediate feedback on progress | ChatGPT/Gemini/Claude provides personalized feedback to students based on information provided by students or teachers (e.g., test scores). |
 | **Co-designer** | AI assists throughout the design process | Teachers can seek ideas from ChatGPT/Gemini/Claude for designing or  updating a curriculum, including rubrics for assessment. Alternatively,  they can focus on specific goals, such as making the curriculum more  accessible. ChatGPT can provide recommendations and suggestions to help  achieve these objectives. |
