@@ -5,10 +5,6 @@
 ([Image credit: HungryMind, Medium](https://medium.com/seeds-for-the-future/the-landscape-of-ai-tools-b5bb62c46022))
 
 ***
-📓 Resources: [https://github.com/ua-data7/LearningResources/wiki/AI-Tools-Landscape](https://github.com/ua-data7/LearningResources/wiki/AI-Tools-Landscape)
-
-[📹 Link to Zoom recording](https://arizona.zoom.us/rec/share/40k6eOtLV8HXd7thEYlFeifgQEeFtKJjHqYTGiGzmG8gCyndqqzY6dnGkWQHt7eq.DdeREL8Dj_-2ydv5?startTime=1701200411000) 11-28-2023.
-***
 
 Artificial intelligence (AI) is rapidly changing the world, and AI tools are at the forefront of this change. AI tools are being used to automate tasks, improve decision-making, and create new products and services.
 
