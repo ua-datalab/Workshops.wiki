@@ -92,7 +92,6 @@ These are just a few of the many AI tool innovations that are happening today. A
 
 **Other**
 * [Genei](https://www.genei.io/)
-
 * [TextLayer](https://textlayer.ai/search)
 * [Wizdom.ai](https://www.wizdom.ai)
 * [Cradle](https://cradle.bio). (Proteins design).
