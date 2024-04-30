@@ -70,6 +70,9 @@ These are just a few of the many AI tool innovations that are happening today. A
 ### AI Knowledge Discovery / Research Assistants
 
 * [chatPDF](https://www.chatpdf.com/)
+* [docAnalyzer.ai](https://docanalyzer.ai/)
+* [Explainpaper](https://www.explainpaper.com/)
+
 
 **Accelerating Search Speed**
 * [Consensus](https://consensus.app/)
@@ -78,8 +81,9 @@ These are just a few of the many AI tool innovations that are happening today. A
 
 **Evaluating Depth Critically**
 * [Elicit](https://elicit.org/) 
-* [Scite](https://scite.ai) 
+* [Scite Assistant](https://scite.ai/assistant) 
 * [SciSpace - typeset.io](https://typeset.io/)
+* [SciSummary](https://scisummary.com/) 
 
 **Expanding Interdisciplinary Breadth**
 * [Connected Papers](https://www.connectedpapers.com/)
@@ -88,7 +92,7 @@ These are just a few of the many AI tool innovations that are happening today. A
 
 **Other**
 * [Genei](https://www.genei.io/)
-* [SciSummary](https://scisummary.com/) 
+
 * [TextLayer](https://textlayer.ai/search)
 * [Wizdom.ai](https://www.wizdom.ai)
 * [Cradle](https://cradle.bio). (Proteins design).
@@ -96,9 +100,12 @@ These are just a few of the many AI tool innovations that are happening today. A
 ### General Writing Assistants
 
 * [Jasper](https://www.jasper.ai/)
+* [Jenni](https://jenni.ai/)
 * [Lex](https://lex.page)
 * [Notion.so](https://www.notion.so/product)
+* [Paperpal](https://paperpal.com/)
 * [Rytr](https://rytr.me)
+* [Unriddle](https://www.unriddle.ai/)
 
 ### AI-Generated Presentation Templates
 
@@ -117,6 +124,7 @@ These are just a few of the many AI tool innovations that are happening today. A
 
 ### AI Tools
 
+ 
 * [AI Tools Database](https://latecheckout.notion.site/eb41766a528a48c595dce5a0594056a0). An extended list of Tools.
 * [Chat with Open Language Models](https://chat.lmsys.org). ([Vicuna](https://vicuna.lmsys.org), 
 [Koala](https://bair.berkeley.edu/blog/2023/04/03/koala/), 
@@ -126,6 +134,7 @@ These are just a few of the many AI tool innovations that are happening today. A
 [LLaMA](https://arxiv.org/abs/2302.13971)). Demos.
 * [CLI Tools for working with ChatGPT and other LLMs](https://simonwillison.net/2023/May/18/cli-tools-for-llms/)
 * [Eleuther AI](https://www.eleuther.ai/). AI Research.
+* [Explore](https://replicate.com/explore). Explore open source LLMs.
 * [Future Tools](https://www.futuretools.io/). AI Tools.
 * [OpenIndex chats](https://www.openindex.ai/chat). Chat agents.
 * [There is an AI for that](https://theresanaiforthat.com/). AI aggregator.
@@ -185,7 +194,9 @@ These are just a few of the many AI tool innovations that are happening today. A
 * [Generative AI](https://libguides.library.arizona.edu/learn-tutorials/specific-subjects). University of Arizona Libraries. 
 * [Generative AI Hub](https://www.ucl.ac.uk/teaching-learning/generative-ai-hub). University College London.
 * [How I use generative AI in my work](https://nicolehennig.com/how-i-use-generative-ai-in-my-work/). Nicole Hennig, University of Arizona.
+* [Instructors as Innovators: a Future-focused Approach to New AI Learning Opportunities, With Prompts](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4802463). Ethan R. Mollick, Lilach Mollick.
 * [Practical AI for Teachers and Students](https://youtube.com/playlist?list=PLwRdpYzPkkn302_rL5RrXvQE8j0jLP02j&si=M-EGJHfZMUXSa-qD). Mollick, Ethan R. and Mollick, Lilach.
+* [Suggested AI Resources for Educators](https://medium.com/@glenn_kleiman/suggested-ai-resources-for-educators-52cd035d8a48). Glenn Kleiman.
 * [Using ChatGPT/Bard in Higher Education](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Using-ChatGPT-and-Bard-in-Higher-Education). Data Science Institute, University of Arizona.
 
 *** 
@@ -212,7 +223,7 @@ These are just a few of the many AI tool innovations that are happening today. A
 ***
 
 Created: 11/28/2023 (C. Lizárraga); 
-Last update: 11/28/2023 (C. Lizárraga)
+Last update: 04/29/2024 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
