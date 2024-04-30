@@ -222,8 +222,8 @@ These are just a few of the many AI tool innovations that are happening today. A
 
 ***
 
-Created: 11/28/2023 (C. Lizárraga); 
-Last update: 04/29/2024 (C. Lizárraga)
+Created: 11/28/2023 (Carlos Lizárraga); 
+Last update: 04/29/2024 (Carlos Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
