@@ -24,13 +24,16 @@ These are just a few of the many AI tool innovations that are happening today. A
 
 ### General AI Chatbots
 
-* [chatGPT 3.5](https://chat.openai.com/) | [chatGPT 4.0](https://openai.com/product/gpt-4). OpenAI.
+* [Free chatGPT 3.5](https://chat.openai.com/) | [Premium chatGPT 4.0, chatGPT 4o](https://openai.com/product/gpt-4). OpenAI.
 * [Claude](https://claude.ai/login). Anthropic. 
 * [Copilot](https://www.microsoft.com/en-us/bing?ep=140&form=MA13LX&es=31). Microsoft.
 * [Gemini](https://gemini.google.com/app). Google.
 * [Le Chat](https://mistral.ai/). Mistral.
 * [Perplexity.ai](https://www.perplexity.ai/). (Try Perplexity Labs to play with different LLM)
 * [Poe](https://poe.com/). (Offers a wide collection of bots).
+
+
+[Phrasly.AI](https://phrasly.ai/). Transforms AI-generated content into undetectable AI text.
 
 **Other options**
 
