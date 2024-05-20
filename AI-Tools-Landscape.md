@@ -191,6 +191,7 @@ These are just a few of the many AI tool innovations that are happening today. A
 
 ### ChatGPT in Education
 
+* [AI for Education: GenAI Chatbot Prompt Library for Educators](https://www.aiforeducation.io/prompt-library)
 * [AI Literacy in the Age of ChatGPT](https://libguides.library.arizona.edu/ai-literacy-instructors/intro). University of Arizona Libraries. 
 * [AI Prompt Library](https://aipromptlibrary.org/index.html#home)
 * [AI Prompt Library - Writing Prompt Generator](https://aipromptlibrary.org/Prompt%20Generators/Writing%20Prompts/writingprompts.html)
@@ -226,7 +227,7 @@ These are just a few of the many AI tool innovations that are happening today. A
 ***
 
 Created: 11/28/2023 (Carlos Lizárraga); 
-Last update: 04/30/2024 (Carlos Lizárraga)
+Last update: 05/20/2024 (Carlos Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
