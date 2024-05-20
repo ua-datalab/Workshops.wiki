@@ -33,11 +33,20 @@ These are just a few of the many AI tool innovations that are happening today. A
 * [Poe](https://poe.com/). (Offers a wide collection of bots).
 
 ### Ollama local LLM models
-* [Meta - Llama 3](https://ollama.com/blog/llama3)
-* [Mistral](https://ollama.com/library/mistral)
+
+#### 
+* [codellama](https://ollama.com/library/codellama). Model for generating and discussing code based on Llama 2.
+* [codegemma](https://ollama.com/library/codegemma). collection of models that can perform a variety of coding tasks.
+* [deepseek-coder](https://ollama.com/library/deepseek-coder). A coding model.
+* [starcoder](https://ollama.com/library/starcoder). A code generation model trained on 80+ programming languages.
+* [starcoder2](https://ollama.com/library/starcoder2). Next-generation code generation model. 
+
+
+* [Llama 3](https://ollama.com/blog/llama3). Meta. 
+* [Mistral](https://ollama.com/library/mistral). Mistral AI.
 * [Mixtral](https://ollama.com/library/mixtral). Mixture of Experts with Mistral. 
 * [Llava](https://ollama.com/library/llava). Vision encoder + Vicuna model.
-
+* [Vicuna](https://ollama.com/library/vicuna). General use chat model based on Llama and Llama 2.
 
 
 
