@@ -192,6 +192,8 @@ These are just a few of the many AI tool innovations that are happening today. A
 ### ChatGPT in Education
 
 * [AI Literacy in the Age of ChatGPT](https://libguides.library.arizona.edu/ai-literacy-instructors/intro). University of Arizona Libraries. 
+* [AI Prompt Library](https://aipromptlibrary.org/index.html#home)
+* [AI Prompt Library - Writing Prompt Generator](https://aipromptlibrary.org/Prompt%20Generators/Writing%20Prompts/writingprompts.html)
 * [Generative AI](https://libguides.library.arizona.edu/learn-tutorials/specific-subjects). University of Arizona Libraries. 
 * [Generative AI Hub](https://www.ucl.ac.uk/teaching-learning/generative-ai-hub). University College London.
 * [How I use generative AI in my work](https://nicolehennig.com/how-i-use-generative-ai-in-my-work/). Nicole Hennig, University of Arizona.
