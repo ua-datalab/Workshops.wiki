@@ -32,6 +32,14 @@ These are just a few of the many AI tool innovations that are happening today. A
 * [Perplexity.ai](https://www.perplexity.ai/). (Try Perplexity Labs to play with different LLM)
 * [Poe](https://poe.com/). (Offers a wide collection of bots).
 
+### Ollama local LLM models
+* [Meta - Llama 3](https://ollama.com/blog/llama3)
+* [Mistral](https://ollama.com/library/mistral)
+* [Mixtral](https://ollama.com/library/mixtral). Mixture of Experts with Mistral. 
+* [Llava](https://ollama.com/library/llava). Vision encoder + Vicuna model.
+
+
+
 
 [Phrasly.AI](https://phrasly.ai/). Transforms AI-generated content into undetectable AI text.
 
