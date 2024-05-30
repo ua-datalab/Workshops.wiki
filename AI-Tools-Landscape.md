@@ -241,6 +241,8 @@ There exist around one hundred different LLM sizes and versions, you can compare
 * [GPT detectors are biased against non-native English writers](https://arxiv.org/abs/2304.02819). ArXiv. April 18, 2023.
 * [How to use ChatGPT to support teachers: The good, the bad, and the ugly](https://blogs.worldbank.org/education/how-use-chatgpt-support-teachers-good-bad-and-ugly?cid=edu_tt_education_en_ext). [Tracy Wilichowski](https://blogs.worldbank.org/team/tracy-wilichowski), [Cristóbal Cobo](https://blogs.worldbank.org/team/cristobal-cobo). May 02, 2023.
 * [Rethinking the entwinement between artificial intelligence and human learning: What capabilities do learners need for a world with AI?](https://www.sciencedirect.com/science/article/pii/S2666920X2200011X). Lina Markauskaite et al., Computers and Education: Artificial Intelligence, Volume 3, 2022.
+* [Science in the Age of AI. How artificial intelligence is
+changing the nature and method of scientific research](https://royalsociety.org/-/media/policy/projects/science-in-the-age-of-ai/science-in-the-age-of-ai-report.pdf). The Royal Society.
 * [Teaching with AI](https://openai.com/blog/teaching-with-ai). Open AI. 
 * [Understanding AI for School: tips for school leaders](https://tdtrust.org/2023/09/08/download-understanding-ai-for-school-tips-for-school-leaders/). Teacher Development Trust (TDT), in collaboration with ISTE, NAHT, ASCL, and CST, UK. 
 * [Using AI to Implement Effective Teaching Strategies in Classrooms: Five Strategies, Including Prompts](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4391243). Ethan R. Mollick and Lilach Mollick. March, 2023.
