@@ -285,6 +285,7 @@ transparency of their algorithms whenever needed.
 * [ChatGPT for Studying: How to use the AI-powered chatbot to learn anything you want](https://www.studysmarter.co.uk/magazine/chatgpt-for-studying/). StudySmarter.
 * [Learn Prompting](https://learnprompting.org/docs/intro). 
 * [Prompt Engineering Guide](https://www.promptingguide.ai/).
+* [Prompts for Education: Enhancing Productivity & Learning](https://github.com/microsoft/prompts-for-edu?tab=readme-ov-file). Microsoft.
 * [The Prompt's The Thing: An Essential Guide to Google Bard](https://spyscape.com/article/bing-prompt-guide). Skyscape.
 * [100+ Creative ideas to use AI in education](https://docs.google.com/presentation/d/1wVgLWgeEvJm3fznlm0aV8ZiuWsW3o3aUQUCcvuM5vxQ/edit#slide=id.p). Sandra Abegglen, Marianna Karatsiori and Antonio Martinez-Arboleda.
 * [200+ Best Bard AI prompts you can't miss - ChatGPT compatible](https://tipseason.com/bard-prompts-for-everyone/). TipSeason.
