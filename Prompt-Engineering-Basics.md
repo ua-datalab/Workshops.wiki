@@ -292,7 +292,7 @@ transparency of their algorithms whenever needed.
 
 ***
 
-Created: 05/28/2023 (C. Lizárraga); Last update: 04/21/2024 (C. Lizárraga)
+Created: 05/28/2023 (C. Lizárraga); Last update: 05/29/2024 (C. Lizárraga)
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
