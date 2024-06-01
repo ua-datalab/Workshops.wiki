@@ -41,9 +41,10 @@ There exist around one hundred different LLM sizes and versions, you can compare
 * [YouChat](https://you.com/)
 * [ChatSonic](https://writesonic.com/chat)
 
-### HuggingFace 
+### HuggingFace LLM Repository
 
-* [HuggingFace](https://huggingface.co/)
+* [HuggingFace Site](https://huggingface.co/)
+* [Documentation](https://huggingface.co/docs)
 * [Models](https://huggingface.co/models)
 
 #### Install Ollama for running LLM models locally
