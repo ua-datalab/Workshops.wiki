@@ -213,13 +213,20 @@ There exist around one hundred different LLM sizes and versions, you can compare
 
 ### ChatGPT in Education
 
-* [AI for Education: GenAI Chatbot Prompt Library for Educators](https://www.aiforeducation.io/prompt-library)
+#### University of Arizona Libraries Resources
+
 * [AI Literacy in the Age of ChatGPT](https://libguides.library.arizona.edu/ai-literacy-instructors/intro). University of Arizona Libraries. 
+* [Generative AI](https://libguides.library.arizona.edu/learn-tutorials/specific-subjects). University of Arizona Libraries.
+* [Creating multimedia with AI tools](https://lib.arizona.edu/tutorials/multimedia-ai/#/)
+* [How I use generative AI in my work](https://nicolehennig.com/how-i-use-generative-ai-in-my-work/). Nicole Hennig, University of Arizona.
+* [Nicole Hennig Blog](https://nicolehennig.com/blog/)
+
+#### General
+
+* [AI for Education: GenAI Chatbot Prompt Library for Educators](https://www.aiforeducation.io/prompt-library)
 * [AI Prompt Library](https://aipromptlibrary.org/index.html#home)
 * [AI Prompt Library - Writing Prompt Generator](https://aipromptlibrary.org/Prompt%20Generators/Writing%20Prompts/writingprompts.html)
-* [Generative AI](https://libguides.library.arizona.edu/learn-tutorials/specific-subjects). University of Arizona Libraries. 
 * [Generative AI Hub](https://www.ucl.ac.uk/teaching-learning/generative-ai-hub). University College London.
-* [How I use generative AI in my work](https://nicolehennig.com/how-i-use-generative-ai-in-my-work/). Nicole Hennig, University of Arizona.
 * [Instructors as Innovators: a Future-focused Approach to New AI Learning Opportunities, With Prompts](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4802463). Ethan R. Mollick, Lilach Mollick.
 * [Practical AI for Teachers and Students](https://youtube.com/playlist?list=PLwRdpYzPkkn302_rL5RrXvQE8j0jLP02j&si=M-EGJHfZMUXSa-qD). Mollick, Ethan R. and Mollick, Lilach.
 * [Suggested AI Resources for Educators](https://medium.com/@glenn_kleiman/suggested-ai-resources-for-educators-52cd035d8a48). Glenn Kleiman.
@@ -251,7 +258,7 @@ changing the nature and method of scientific research](https://royalsociety.org/
 ***
 
 Created: 04/18/2023 (Carlos Lizárraga); 
-Last update: 05/20/2024 (Carlos Lizárraga)
+Last update: 05/31/2024 (Carlos Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
