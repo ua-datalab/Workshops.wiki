@@ -217,7 +217,7 @@ There exist around one hundred different LLM sizes and versions, you can compare
 
 * [AI Literacy in the Age of ChatGPT](https://libguides.library.arizona.edu/ai-literacy-instructors/intro). University of Arizona Libraries. 
 * [Generative AI](https://libguides.library.arizona.edu/learn-tutorials/specific-subjects). University of Arizona Libraries.
-* [Creating multimedia with AI tools](https://lib.arizona.edu/tutorials/multimedia-ai/#/)
+* [Creating multimedia with AI tools](https://lib.arizona.edu/tutorials/multimedia-ai/#/). University of Arizona Libraries.
 * [How I use generative AI in my work](https://nicolehennig.com/how-i-use-generative-ai-in-my-work/). Nicole Hennig, University of Arizona.
 * [Nicole Hennig Blog](https://nicolehennig.com/blog/)
 
