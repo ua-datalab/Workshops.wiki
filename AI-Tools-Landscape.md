@@ -41,9 +41,9 @@ There exist around one hundred different LLM sizes and versions, you can compare
 * [YouChat](https://you.com/)
 * [ChatSonic](https://writesonic.com/chat)
 
-### Ollama local LLM models
+#### Ollama local LLM models
 
-#### General LLM ([All Models](https://ollama.com/library))
+##### General LLM ([All Models](https://ollama.com/library))
 
 * [Llama 3](https://ollama.com/blog/llama3). Meta. 
 * [Llava](https://ollama.com/library/llava). Vision encoder + Vicuna model.
@@ -52,7 +52,7 @@ There exist around one hundred different LLM sizes and versions, you can compare
 * [Phi3](https://ollama.com/library/phi3). Microsoft.
 * [Vicuna](https://ollama.com/library/vicuna). General use chat model based on Llama and Llama 2.
 
-#### Fine-tuned LLM on coding
+##### Fine-tuned LLM on coding
  
 * [codellama](https://ollama.com/library/codellama). Model for generating and discussing code based on Llama 2.
 * [codegemma](https://ollama.com/library/codegemma). collection of models that can perform a variety of coding tasks.
