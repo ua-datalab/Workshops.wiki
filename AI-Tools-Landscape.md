@@ -226,6 +226,7 @@ There exist around one hundred different LLM sizes and versions, you can compare
 * [Creating multimedia with AI tools](https://lib.arizona.edu/tutorials/multimedia-ai/#/). University of Arizona Libraries.
 * [How I use generative AI in my work](https://nicolehennig.com/how-i-use-generative-ai-in-my-work/). Nicole Hennig, University of Arizona.
 * [Nicole Hennig Blog](https://nicolehennig.com/blog/)
+* [Learning with AI](https://umaine.edu/learnwithai/). University of Maine AI Learning Resources.
 
 #### General
 
