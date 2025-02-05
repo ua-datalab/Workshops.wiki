@@ -1,9 +1,8 @@
- **UA DATALAB WORKSHOP SERIES, FALL 2023**
+### 
 
-:notebook: These notes: **https://github.com/ua-datalab/Workshops/wiki/Introduction-to-Python-for-Data-Science**
+:computer: [Jupyter Notebook with examples](https://github.com/ua-datalab/Workshops/blob/main/Introduction_to_Python_for_Data_Science/Intro_to_Python.ipynb)
 
-:computer: Codebase with examples: **https://github.com/ua-datalab/Workshops/blob/main/Introduction-to-Python-for-Data-Science/Intro_to_Python.ipynb**
-
+****
 
 ## An Introduction to Python for Data Science
 
