@@ -20,27 +20,29 @@ Python is an [open-source](https://en.wikipedia.org/wiki/Open-source_software), 
 According to the [TIOBE Index](https://en.wikipedia.org/wiki/TIOBE_index), [Python is the most popular language](https://www.tiobe.com/tiobe-index/) used by the program developers community. 
   
 
-Python is one of the popular languages used by data scientists for various applications. Python provide great functionality to work in mathematics, statistics, machine learning, data visualization and scientific computing. It has a wide collection of libraries to support data science applications. See [Kaggle free courses on Python](https://www.kaggle.com/learn).  
+Python is one of the most popular programming languages used by data scientists. It provides excellent functionality for mathematics, statistics, machine learning, data visualization, and scientific computing. Its wide collection of libraries makes it ideal for data science applications. See [Kaggle free courses on Python](https://www.kaggle.com/learn).  
 
 ***
 
 ### Main Python Libraries
 
-Since Python is developed by a wide community of developers and users, there is a set of libraries that can be used for specific tasks. We mention a few:
-
+Thanks to Python's large community of developers and users, many specialized libraries are available for different tasks. Here are some key examples:
 
 * [Numpy](https://numpy.org). The fundamental library for [scientific computing](https://en.wikipedia.org/wiki/Computational_science). 
 * [SciPy](https://scipy.org). Fundamental [algorithms](https://en.wikipedia.org/wiki/Algorithm) for scientific computing.
 * [Pandas](https://pandas.pydata.org). Basic library for [Data Analysis](https://en.wikipedia.org/wiki/Data_analysis) with Python.
+* [Polars](https://pola.rs). Polars is an open-source data manipulation library that's among the fastest single-machine data processing tools available. 
 * [Matplotlib](https://matplotlib.org). Basic [data visualization](https://en.wikipedia.org/wiki/Data_and_information_visualization) library in Python.
 * [Seaborn](https://seaborn.pydata.org). Specialized library for [statistical data](https://en.wikipedia.org/wiki/Data) visualization.
 * [Scikit-learn](https://scikit-learn.org/stable/). A [Machine Learning](https://en.wikipedia.org/wiki/Machine_learning) library for Python.
 * [Scikit-image](https://scikit-image.org). A machine learning library for [digital image processing](https://en.wikipedia.org/wiki/Digital_image_processing). 
-* [Tensorflow 2.0](https://www.tensorflow.org). Specialized library for [Deep Learning](https://en.wikipedia.org/wiki/Deep_learning) Models.
+* [Tensorflow](https://www.tensorflow.org). Specialized library for [Deep Learning](https://en.wikipedia.org/wiki/Deep_learning) Models.
 * [PyTorch](https://pytorch.org). Another library for Deep Learning. 
-* [Hugging Face](). A collection of Deep Learning models named [Transformer](https://en.wikipedia.org/wiki/Transformer_(machine_learning_model)) used for [Natural Language Processing](https://en.wikipedia.org/wiki/Natural_language_processing), [Machine Translation](https://en.wikipedia.org/wiki/Machine_translation) and [Computer Vision](https://en.wikipedia.org/wiki/Computer_vision). 
+* [Hugging Face](https://huggingface.co/). A collection of Deep Learning models named [Transformer](https://en.wikipedia.org/wiki/Transformer_(machine_learning_model)) used in [Natural Language Processing](https://en.wikipedia.org/wiki/Natural_language_processing), [Large Language Models](https://en.wikipedia.org/wiki/Large_language_model), [Machine Translation](https://en.wikipedia.org/wiki/Machine_translation) and [Computer Vision](https://en.wikipedia.org/wiki/Computer_vision). 
+* [OpenCV](https://opencv.org/get-started/). A computer vision library.
+* [YOLO](https://docs.ultralytics.com/). Python library for real-time object detection and image segmentation model. 
 
-Machine Learning and Deep Learning are beyond the scope of this workshop.  
+[Machine Learning](https://github.com/ua-datalab/MLWorkshops/wiki/An-Overview-of-ML-Algorithms) and [Deep Learning](https://github.com/ua-datalab/MLWorkshops/wiki/An-Overview-of-Deep-Learning-Algorithms) are beyond the scope of this workshop.  
 
 ***
 
@@ -50,24 +52,24 @@ There are several options for working with Python.
 * There is a [Command-Line Interface](https://en.wikipedia.org/wiki/Command-line_interface) for a [command shell](https://en.wikipedia.org/wiki/Shell_(computing)) Python named [iPython (interactive Python)](https://en.wikipedia.org/wiki/IPython).
 * There are [GUI (graphical user interface)](https://en.wikipedia.org/wiki/Graphical_user_interface) options like the web-based [Jupyter Lab / Jupyter Notebooks](https://jupyter.org) or [Spyder](https://www.spyder-ide.org).
 
-For our workshops we will be using Jupyter Notebooks run on Google Colab.
+In our workshops, we will use Jupyter Notebooks running on [Google Colab](https://colab.research.google.com/).
 
 **[Please see Slides](https://docs.google.com/presentation/d/1TKrgqGFTiptUi-tbNtwG-rHS1UsYPPSqXdEZdlRFgU0/edit?usp=sharing)**
 
 ### Working in Python.
 
-There are two options for working in Python. Offline and Cloud-based platforms. 
+There are two options for working in Python: Offline and Cloud-based platforms. 
 
-* **Offline method**. Need to install all Python libraries in a local machine. The [Anaconda Python](https://www.anaconda.com) has all the packages needed. You can [download the free academic license version](https://www.anaconda.com/products/distribution). 
-* **Cloud-based option**. Again, there are several options. We recommend using [_Google Colab_ (colab.research.google.com)](https://colab.research.google.com) with your _Gmail account_.
+* **Offline method**. You need to install all Python libraries on a local machine. The [Anaconda Python](https://www.anaconda.com) has all the packages needed. You can [download the free academic license version](https://www.anaconda.com/products/distribution). 
+* **Cloud-based option**. Again, there are several options. We recommend using [_Google Colab_ (colab.research.google.com)](https://colab.research.google.com) with your _Gmail account_. If you are a student at the University of Arizona, you have access to cloud computing infrastructure like [CyVerse](https://learning.cyverse.org/), [High-Performance Computing](https://hpcdocs.hpc.arizona.edu/), and others. 
  
 ***
 
 ### Using Jupyter Notebooks in _Google Colab_.
 
-[_Google Colab_](https://colab.research.google.com/) offers a basic free Python development environment on Google Cloud. It has the advantage of storing all our files in the Google Drive, as well as storing a copy of our code in [Github.com](https://github.com).
+[_Google Colab_](https://colab.research.google.com/) offers a basic free Python development environment on Google Cloud. It has the advantage of storing all our files in Google Drive, as well as storing a copy of our code in [Github.com](https://github.com) to be shared with others.
 
-Start your [_Google Colab_ session](https://colab.research.google.com/) login in into the platform. 
+Start your [_Google Colab_ session](https://colab.research.google.com/) login into the platform. 
 
 <p><img src="https://github.com/clizarraga-UAD7/Workshops/blob/main/Intro2Python1.png" width=840>
 
@@ -85,8 +87,8 @@ Python, like any programming language, has data types and arithmetic operations.
 <details closed>
   <summary>:memo: Code Style: Python Programming Best Practices(Click to open)</summary>
 
-* Use 4-space indentation, and no tabs.
-* 4 spaces are a good compromise between small indentation (allows greater nesting depth) and large indentation (easier to read). Tabs introduce confusion, and are best left out.
+* Use 4-space indentation and no tabs.
+* 4 spaces are a good compromise between small indentation (allows greater nesting depth) and large indentation (easier to read). Tabs introduce confusion and are best left out.
 * Wrap lines so that they don’t exceed 79 characters. Use `\` to break a long line. 
 * This helps users with small displays and makes it possible to have several code files side-by-side on larger displays.
 * Use blank lines to separate functions and classes, and larger blocks of code inside functions.
@@ -94,20 +96,20 @@ Python, like any programming language, has data types and arithmetic operations.
 * Use docstrings, that is comments extending several lines to document your code.
 * Use spaces around operators and after commas, but not directly inside bracketing constructs: a = f(1, 2) + g(3, 4).
 * Name your classes and functions consistently; the convention is to use UpperCamelCase for classes and lowercase_with_underscores for functions and methods.
-* Special symbols and non-Roman scripts can sometime cause encoding and compatibility issues. Consider using Plain ASCII.
+* Special symbols and non-Roman scripts can sometimes cause encoding and compatibility issues. Consider using Plain ASCII.
 
 </details>
 
-### Using, storing and accessing data with Python
+### Using, storing, and accessing data with Python
 
 #### Variables.
 
 A variable has two parts, a string of characters and numbers (name), and an associated piece of information (value). We use the **assignment operator**  “=” symbol, to assign values to variables in Python. For example, the line `x=5` assigns the value 5 to the variable with name “x”. 
-When we execute this line in Python, this number will be stored into this variable. 
-Until the value is changed or the variable deleted, the character x behaves like the value 5. We can manipulate the variable in many ways, such as perform mathematical operations with it, or print it:
+When we execute this line in Python, this number will be stored in this variable. 
+Until the value is changed or the variable deleted, the character x behaves like the value 5. We can manipulate the variable in many ways, such as performing mathematical operations with it, or printing it:
 
 [**Numbers (Integers and Floating)**](https://docs.python.org/3/tutorial/introduction.html#numbers)
-Values assigned to numeric varibles can be used for arithmetic calculations:
+Values assigned to numeric variables can be used for arithmetic calculations:
 ```
 x = 5          # Define x = 5 as an Integer. 
 print(type(x)) # Prints type "<class 'int'>"
@@ -115,10 +117,10 @@ print(x)       # Prints "5"
 print(x + 1)   # Addition; prints "6"
 ```
 
-Python automatically classifies the type of variables. Besides floats and integers, we can also create Boolean variables and strings:
+Python automatically classifies the type of variables. Besides _floats_ and _integers_, we can also create _Boolean variables_ and _strings_:
 
 **Boolean or logical variables (True, False)**
-Boolean variables can be used when we want to assign truth values to our variables.
+Boolean variables store truth values (true/false) in our programs.
 ```
 t = True
 f = False
@@ -130,7 +132,7 @@ print(t != f)  # Logical XOR; prints "True"
 ```
 <details closed>
   <summary>:memo: Some details about Boolean values (Click to open)</summary>
-  In order to assign a boolean value to a variable, we can use the words `True` or `False` after the assignment operator (note the capitalization).
+  To assign a _boolean value_ to a variable, we can use the words `True` or `False` after the assignment operator (note the capitalization).
   
   `True` and `False` behave similar to integers like 1 and 0. It’s possible to assign a Boolean value to variables, but cannot use `True` as a variable name.
 ```
@@ -178,7 +180,7 @@ For more details, see [this helpful tutorial](https://pythonnumericalmethods.ber
 
 ### Operators in Python
 
-In order to structure queries we need operators. Python offers many conditional and comparison operators:
+In order to structure queries we need _operators_. Python offers many conditional and comparison operators:
 
 
 | Operators |   |
@@ -193,7 +195,7 @@ In order to structure queries we need operators. Python offers many conditional 
 
 #### Data Structures.
 
-By default Python has several objects to store data: lists, dictionaries, sets, and tuples.
+By default Python has several objects to store data: _lists_, _dictionaries_, _sets_, and _tuples_.
 
 <details closed>
   <summary>:memo: Note (Click to open)</summary>
@@ -201,7 +203,7 @@ Python counting start at 0.
 </details>
 
 [**Lists**](https://docs.python.org/3/tutorial/datastructures.html#more-on-lists)
-A list is created by using the `[]` parenthesis.
+A _list_ is created by using the `[]` parenthesis.
 ```
 xs = [1, 2, 3]    # Create a list
 print(xs, xs[2])  # Prints "[1, 2, 3] 3"
@@ -214,7 +216,7 @@ x = xs.pop()      # Remove and return the last element of the list
 print(x, xs)      # Prints "bar [1, 2, 'foo']"
 ```
 
-Slicing or accessing the contents of a list.
+_Slicing_ or accessing the contents of a list.
 ```
 nums = list(range(5))     # range is a built-in function that creates a list of integers
 print(nums)               # Prints "[0, 1, 2, 3, 4]"
@@ -229,7 +231,7 @@ print(nums)               # Prints "[0, 1, 8, 9, 4]"
 
 [**Tuples**](https://docs.python.org/3/tutorial/datastructures.html#tuples-and-sequences)
 
-A tuple is an ordered list of values. It is immutable, i.e, once created, its state cannot be modified. A tuple is in many ways similar to a list. One of the most important differences is that tuples can be used as keys in dictionaries and as elements of sets, while lists cannot. A tuple is created by using the `()` parenthesis.
+A _tuple_ is an ordered list of values. It is immutable, i.e, once created, its state cannot be modified. A tuple is in many ways similar to a list. One of the most important differences is that tuples can be used as keys in dictionaries and as elements of sets, while lists cannot. A tuple is created by using the `()` parenthesis.
 
 ```
 d = {(x, x + 1): x for x in range(10)}  # Create a dictionary with tuple keys
@@ -242,7 +244,7 @@ print(d[(1, 2)])  # Prints "1"
 
 [**Sets**](https://docs.python.org/3/tutorial/datastructures.html#sets)
 
-A set is an unordered collection of distinct elements. It is created by enclosing elements in teh `{}` parenthesis.
+A _set_ is an unordered collection of distinct elements. It is created by enclosing elements in the `{}` parenthesis.
 
 ```
 animals = {'cat', 'dog'}
@@ -260,7 +262,7 @@ print(len(animals))       # Prints "2"
 
 [**Dictionaries**](https://docs.python.org/3/tutorial/datastructures.html#dictionaries)
 
-A dictionary stores (key, value) pairs. In a list, we call an item by using its index or position. While using dictionaries, we use a pair's key in order to call the value:
+A _dictionary_ stores (key, value) pairs. In a list, we call an item by using its index or position. While using dictionaries, we use a pair's key in order to call the value:
 
 ```
 d = {'cat': 'cute', 'dog': 'furry'}  # Create a new dictionary with some data
@@ -280,10 +282,10 @@ values_list = list(d.values()) #creates a list of values in the dictionary
 
 #### Iteration and Loops
 
-In Python, objects like lists, tuples and dictionaries provide a stream of items that can be used one after th other, automatically. 
+In Python, objects like lists, tuples and dictionaries provide a stream of items that can be used one after the other, automatically. 
 We can **loop** over the elements of any such **iterable object**, in order to generate multiple, automatic outputs.
 
-Ex. a **for** loop for a list, that will run as many times as there are objects in the list:
+Ex. a _for loop_ for a list, that will run as many times as there are objects in the list:
 
 ```
 animals = ['cat', 'dog', 'monkey']
@@ -298,7 +300,7 @@ for num in nums:
   squares.append(square)
 ```
 
-We can also use list compreghension to execute the same for loop seen above:
+We can also use a _list_ to execute the same for loop seen above:
 
 ```
 nums = [0, 1, 2, 3, 4]
@@ -306,7 +308,7 @@ squares = [num ** 2 for num in nums]
 print(squares)   # Prints [0, 1, 4, 9, 16]
 ```
 
-We can also generate the sqaures for all numbers from 0-4 using `range()`:
+Similarly, we can generate the squares for all numbers from 0-4 using `range()`:
 
 ```
 squares = [x ** 2 for x in range(5)]
@@ -337,7 +339,7 @@ for key, value in d.items():
 
 ### Advanced operations with Numpy
 
-[Numpy](http://www.numpy.org/) is the core library for scientific computing in Python. It provides a high-performance multidimensional array object, and tools for working with these arrays. Numpy adds a great deal of functionality and gives us a bigger toolset for working with our data.
+[Numpy](http://www.numpy.org/) is the core library for scientific computing in Python. It provides high-performance multidimensional arrays and tools for working with them. This library significantly expands Python's capabilities for data manipulation.
 
 [Numpy](https://numpy.org/doc/stable/reference/index.html#reference) includes a large collection of mathematical defined functions. 
 * [Basic Mathematical Functions](https://numpy.org/doc/stable/reference/routines.math.html)
@@ -347,7 +349,7 @@ for key, value in d.items():
 * [And more ...](https://numpy.org/doc/stable/reference/routines.html) 
 
 
-Before we start working with the **Numpy Library**, we need to **load** (_import_) it into the working memory, by including the following line in a Jupyter Notebook code cell.
+Before we start working with the **Numpy Library**, we need to **load** (_import_) it into the current working memory, by including the following line in a Jupyter Notebook code cell.
 
 ```
 import numpy as np
