@@ -559,6 +559,8 @@ print(v.T)  # Prints "[1 2 3]"
 * [Python Tutorial](https://docs.python.org/3/tutorial/index.html). Python.org.
 * [Numpy Tutorial](https://numpy.org/doc/stable/user/absolute_beginners.html#). Numpy.org.
 * [SciPy User's Guide](https://docs.scipy.org/doc/scipy/tutorial/index.html#user-guide). SciPy.org.
+* [Digital Library: A Collection of Python Programming Books](https://github.com/ua-data7/LearningResources/wiki/Python-Programming-Language)
+* [UArizona DataLab Introduction to Data Science](https://github.com/ua-datalab/Workshops/wiki)
 
 #### Cheat Sheets
 * [Jupyter Notebook.](https://www.datacamp.com/cheat-sheet/jupyter-notebook-cheat-sheet) Cheat Sheet. Datacamp.
