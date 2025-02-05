@@ -577,12 +577,12 @@ print(v.T)  # Prints "[1 2 3]"
 ***
 
 Created: 05/20/2022 (C. Lizárraga); 
-Last update: 10/03/2023 (M. Krishnaswamy)
+Last update: 02/05/2025 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [  CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
-[UArizona DataLab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute, University of Arizona, 2023.
+[UArizona DataLab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute, University of Arizona, 2025.
 
 <img src="https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29_0.svg" width="256">
   
