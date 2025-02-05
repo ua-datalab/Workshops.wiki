@@ -4,7 +4,6 @@
 
 :computer: Codebase with examples: **https://github.com/ua-datalab/Workshops/blob/main/Introduction-to-Python-for-Data-Science/Intro_to_Python.ipynb**
 
-[:video_camera: Link to Zoom recording](https://arizona.zoom.us/rec/share/4oHvg2ZVv2oE4axy8AfKIrq0hsGw6I4KyClOcOWXZsT_Id8w8S0Ko4Ufw4NRTA3c.wjBE_f6PBcS52aoA) - (10-03-2023)
 
 ## An Introduction to Python for Data Science
 
@@ -12,7 +11,7 @@
 
 ***
 
-[Python](https://en.wikipedia.org/wiki/Python_(programming_language)) is one of the used [programming languages](https://en.wikipedia.org/wiki/Programming_language) in [Data Science](https://en.wikipedia.org/wiki/Data_science), as are [R](https://en.wikipedia.org/wiki/R_(programming_language)), [Julia](https://en.wikipedia.org/wiki/Julia_(programming_language)) and [SQL](https://en.wikipedia.org/wiki/SQL). 
+[Python](https://en.wikipedia.org/wiki/Python_(programming_language)) is one of the most used [programming languages](https://en.wikipedia.org/wiki/Programming_language) in [Data Science](https://en.wikipedia.org/wiki/Data_science), as also [R](https://en.wikipedia.org/wiki/R_(programming_language)), [Julia](https://en.wikipedia.org/wiki/Julia_(programming_language)) and [SQL](https://en.wikipedia.org/wiki/SQL). 
 
 Python is an [open-source](https://en.wikipedia.org/wiki/Open-source_software), [high-level](https://en.wikipedia.org/wiki/High-level_programming_language), [interpreted](https://en.wikipedia.org/wiki/Interpreter_(computing)), [general-purpose programming language](https://en.wikipedia.org/wiki/General-purpose_programming_language). Its design philosophy emphasizes [code readability](https://en.wikipedia.org/wiki/Code_readability) with the use of [significant indentation](https://en.wikipedia.org/wiki/Off-side_rule).
 
