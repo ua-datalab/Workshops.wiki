@@ -6,7 +6,7 @@
 
 ## An Introduction to Python for Data Science
 
-<p><img src="https://github.com/clizarraga-UAD7/Workshops/blob/main/Python-Ecosystem.png" width=840 title="Python Ecosystem">
+<p><img src="https://github.com/ua-datalab/AI-for-Professionals/blob/main/images/Python_env.png?raw=true" width=840 title="Python Ecosystem">
 
 ***
 
